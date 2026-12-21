@@ -1,0 +1,437 @@
+# New designs after the 1 January 2000 start, per nation: YEAR CODE Name [< base design]
+# CODE is a vehicle type from tools/eqlib.py. Without "< base", the design copies the modules of an
+# MD design with the same name if one exists, otherwise the nation's previous design of that type,
+# then takes the newest hull and modules unlocked by that year. "?" before the year = planned.
+
+[USA]
+2002 TRA C-17A Globemaster III
+2002 UAV MQ-1B Predator < RQ-1 Predator
+2003 APC M1126 Stryker ICV < M1126 Stryker Combat Vehicle
+2005 LT M1127 Stryker RV < M3A3 Bradley CFV
+2005 IFV M2A3 Bradley
+2005 ASF F-22A Raptor
+2006 CVF F/A-18E Super Hornet
+2006 CVMR F/A-18F Super Hornet
+2007 UAV MQ-9A Reaper < RQ-1 Predator
+2008 MBT M1A2 SEP
+2009 CVAEW E-2D Advanced Hawkeye < E-2 Hawkeye
+2010 DD Arleigh Burke Class Flight IIA
+2010 SSK Virginia Class Block I
+2011 AH AH-64E Apache Guardian < AH-64D Apache Longbow
+2013 LRMP P-8A Poseidon < P-3 Orion
+2014 LHD America Class < Wasp Class
+2015 CVL F-35B Lightning II
+2016 LMR F-35A Lightning II
+2016 SDD Zumwalt Class < Arleigh Burke Class Flight IIA
+2017 CV Gerald R. Ford Class < Nimitz Class RCOH
+2019 CVL F-35C Lightning II
+2020 MBT M1A2C (SEPv3) < M1A2 SEP
+2020 MRF F-15EX Eagle II < F-15E Strike Eagle
+2022 SPAA M-SHORAD Stryker < AN/TWQ-1 Avenger
+2022 SPG M109A7 Paladin < M109A6 Paladin
+2023 BMB B-21 Raider < B-2A Spirit
+2023 LT M10 Booker < M3A3 Bradley CFV
+2023 DD Arleigh Burke Class Flight III < Arleigh Burke Class Flight IIA
+2023 GUN AC-130J Ghostrider < AC-130U Spooky
+2024 MLRS M142 HIMARS < M270
+2025 APC AMPV < M113A3
+?2028 IFV XM30 MICV < M2A3 Bradley
+?2028 FF Constellation Class < Oliver Hazard Perry Class
+?2029 SSBN Columbia Class < Ohio Class
+?2030 TH MV-75 Cheyenne II < Generic Transport Helicopter
+?2030 ASF F-47 < F-22A Raptor
+
+[SOV]
+2003 MBT T-90A < T-72B
+2006 AH Mi-28N Night Hunter < Mi-24V
+2008 AH Ka-52 Alligator < Mi-24V
+2010 CAS Su-34 Fullback < Su-24M
+2012 LMR Su-30SM < MiG-29S Fulcrum
+2012 MBT T-72B3 < T-72B
+2013 SPAA Pantsir-S1 < 9K33M3 Osa-AKM
+2014 ASF Su-35S < MiG-31 Foxhound
+2014 SSBN Borei Class
+2014 SSK Yasen Class < Kilo Class
+2016 MLRS Tornado-G < BM-27 Uragan
+2016 CORV Buyan-M Class < Tarantul Class
+2016 FF Admiral Grigorovich Class < Krivak III Class
+2018 IFV BMP-3M < BMP-2
+2019 APC BTR-82A < BTR-70
+2019 FF Admiral Gorshkov Class < Krivak III Class
+2020 SPG 2S19M2 Msta-S < 2S3M Akatsiya
+2021 MBT T-90M Proryv < T-72B
+2022 ASF Su-57 Felon < MiG-31 Foxhound
+2023 UAV S-70 Okhotnik < RQ-1 Predator
+?2026 SPG 2S35 Koalitsiya-SV < 2S3M Akatsiya
+?2027 IFV T-15 Armata TBMP < BMP-2
+?2028 MBT T-14 Armata < T-72B
+
+[CHI]
+2001 MBT ZTZ-99 < ZTZ-96
+2004 LMR J-10A < J-6
+2007 ASF J-11B < Su-27S
+2009 IFV ZBD-04A < ZSL92
+2010 SPG PLZ-05 < PZL-83
+2012 CV Liaoning Class (Type 001) < Kuznetsov Class
+2013 CVF J-15 Flying Shark < Su-33
+2013 DD Type 052D Class < Type 052 Class
+2013 CORV Type 056 Class < Type 037 Class
+2014 FF Type 054A Class < Type 053H3 Class
+2015 LT ZTL-11 < Type-62
+2016 AH Z-10 < Z-9W
+2016 TRA Y-20 Kunpeng < Shaanxi Y-5
+2017 ASF J-20 Mighty Dragon < Su-27S
+2018 MBT ZTQ-15 < ZTZ-96
+2019 CV Shandong Class (Type 002) < Kuznetsov Class
+2019 MLRS PHL-16 < PHZ-89
+2020 CG Type 055 Class < Type 052 Class
+2021 LHD Type 075 Class < Ropucha I Class
+2021 MRF J-16 < Su-30MKK
+2022 BMB Xian H-6K < Harbin H-5
+2022 SSBN Type 094A Class < Type 092 Class
+?2026 CV Fujian Class (Type 003) < Kuznetsov Class
+?2027 CVF J-35 < Su-33
+?2028 SSK Type 095 Class < Type 035G Class
+
+[ENG]
+2001 IFV FV510 Warrior
+2003 TRA C-17 Globemaster III
+2004 AH WAH-64D Apache AH1 < AH-64D Apache Longbow
+2007 MRF Eurofighter Typhoon FGR4 < Typhoon Tranche 1
+2009 DD Type 45 Daring Class < Type 42 Class
+2010 SSK Astute Class < Trafalgar Class
+2011 TRA A400M Atlas < C-130 Hercules
+2014 MBT Challenger 2 TES < Challenger 2
+2017 CV Queen Elizabeth Class < Queen Elizabeth Carrier
+2018 CVL F-35B Lightning II
+2019 UAV MQ-9A Reaper < RQ-1 Predator
+2020 LRMP P-8A Poseidon < Hawker Siddeley Nimrod
+2023 AH AH-64E Apache AH2 < AH-64D Apache Longbow
+?2025 LT Ajax < FV107 Scimitar
+?2026 APC Boxer < FV432
+?2027 MBT Challenger 3 < Challenger 2
+?2027 SPG RCH 155 < AS-90
+?2028 FF Type 26 City Class < Type 23 Class
+?2028 SSBN Dreadnought Class < Dreadnought-class
+
+[FRA]
+2001 CV Charles de Gaulle Class
+2001 CVMR Rafale M < Super Etendard
+2006 ASF Rafale C
+2006 MRF Rafale B
+2008 IFV VBCI < AMX-10P
+2009 LHD Mistral Class < Foudre Class
+2009 AH Tigre HAP < SA-342 Gazelle
+2009 SPG CAESAR < AMX-30 AuF1
+2012 FF Aquitaine Class (FREMM) < La Fayette Class
+2013 TRA A400M Atlas < CASA/IPTN CN-235
+2016 MBT Leclerc S2 < Leclerc S1
+2020 SSK Suffren Class (Barracuda) < Rubis Class
+2019 UAV MQ-9A Reaper < RQ-1 Predator
+2021 APC VBMR Griffon < VAB
+2022 LT EBRC Jaguar < AMX-10 RC
+?2025 FF Amiral Ronarc'h Class (FDI) < La Fayette Class
+?2028 MBT Leclerc XLR < Leclerc S1
+
+[GER]
+2002 AH Eurocopter Tiger UHT < MBB Bo 105
+2004 MRF Eurofighter Typhoon < Typhoon Tranche 1
+2004 FF Sachsen Class < Brandenburg Class
+2005 SSK Type 212A Class < Type 206 Class
+2008 CORV Braunschweig Class < Frankenthal Class
+2010 SPG PzH 2000 < M109A3G
+2012 APC Boxer < M113
+2014 MBT Leopard 2A6 < Leopard 2A4
+2015 IFV Puma < Marder 1A3
+2017 TRA A400M Atlas < Transall C-160
+2019 FF Baden-Württemberg Class < Brandenburg Class
+2020 MBT Leopard 2A7V < Leopard 2A4
+2023 SPAA Skyranger 30 < FlakPz Gepard 1A
+?2026 LRMP P-8A Poseidon < Atlantique 2
+?2027 LMR F-35A Lightning II
+?2028 FF F126 Class < Brandenburg Class
+
+[TUR]
+2002 MBT M60T Sabra < M60A3
+2004 SPG T-155 Fırtına < M52T
+2006 MBT Leopard 2A4
+2011 CORV Ada Class < Kılıç I Class
+2014 AH T129 ATAK < AH-1W SuperCobra
+2015 UAV Bayraktar TB2 < RQ-1 Predator
+2016 APC Kirpi < M113
+2017 IFV ACV-15 AIFV
+2019 MLRS T-122 Sakarya < M52T
+2020 SPAA Korkut < M42 Duster
+2021 UAV Bayraktar Akıncı < RQ-1 Predator
+2023 LHD TCG Anadolu < Príncipe de Asturias Class
+2023 FF Istif Class < Barbaros Class
+2024 MBT Altay < Leopard 2A4
+?2026 IFV Tulpar < ACV-15 AIFV
+?2027 UAV Bayraktar Kızılelma < RQ-1 Predator
+?2028 ASF TF Kaan < F-22A Raptor
+?2028 SSK Reis Class < Type 209 Class
+
+[PER]
+2002 LT Tosan < FV101 Scorpion
+2006 MBT Zulfiqar-3 < T-72B
+2010 CORV Jamaran Class < Bayandor Class
+2013 MLRS Fajr-5 < Fajr-1
+2014 UAV Shahed 129 < RQ-1 Predator
+2016 SPAA Bavar-373 < ZSU-23-4M3 Biryusa
+2018 LMR HESA Kowsar < Pilatus PC-7
+2020 MBT Karrar < T-72B
+2021 UAV Shahed 136 < RQ-1 Predator
+?2026 ASF Su-35S < HESA F-14A Tomcat
+
+[ISR]
+2003 MBT Merkava Mk.4 < Merkava Mk.2
+2004 LMR F-16I Sufa < F-16C Barak II
+2008 APC Namer < Bardehlas
+2010 UAV Heron TP < RQ-1 Predator
+2016 CORV Sa'ar 5 Class
+2017 LMR F-35I Adir < F-16C Barak II
+2019 SSK Dolphin II Class < Dolphin Class
+2021 FF Sa'ar 6 Class < Sa'ar 5 Class
+2023 MBT Merkava Mk.4 Barak < Merkava Mk.2
+2023 IFV Eitan < Bardehlas
+?2026 SPG Sigma (Roem) < M109A2 Rochev
+?2028 MRF F-15IA < F-15I Ra'am
+
+[RAJ]
+2004 MBT T-90S Bhishma < Ajeya MK1
+2004 CVL MiG-29K < Sea Harrier F(A).2
+2010 FF Shivalik Class < Brahmaputra Class
+2011 MBT Arjun Mk1 < Ajeya MK1
+2013 CV Vikramaditya Class < Centaur Class
+2014 DD Kolkata Class < Delhi Class
+2016 LMR HAL Tejas Mk1 < MiG-21bis
+2016 LRMP P-8I Neptune < Tu-142
+2017 SSK Kalvari Class < Sindhughosh Class - Torpedo Variant
+2018 SPG K9 Vajra-T < M46 Catapult
+2019 AH AH-64E Apache < Mi-24D
+2020 MRF Rafale EH < Su-30MKI
+2021 DD Visakhapatnam Class < Delhi Class
+2022 CV Vikrant Class < Centaur Class
+2023 AH HAL Prachand < Mi-24D
+?2026 MBT Arjun Mk1A < Ajeya MK1
+?2027 LT Zorawar < BRDM-2
+
+[PAK]
+2001 MBT Al-Khalid < T-80UD
+2009 LMR JF-17 Thunder < F-16A Blk 20
+2010 FF Zulfiquar Class < Type 21 Class
+2015 UAV Burraq < RQ-1 Predator
+2017 SPG M109A5
+2020 MLRS A-100 < BM-21 Grad
+2022 LMR J-10CE < F-16A Blk 20
+2023 FF Tughril Class < Type 21 Class
+2024 MBT Haider (VT-4) < T-80UD
+?2026 SSK Hangor Class < Agosta Class
+
+[JAP]
+2002 DD Murasame Class
+2007 DD Atago Class < Asagiri Class
+2009 LHD Hyūga class
+2009 SSK Sōryū Class < Harushio Class
+2012 MBT Type 10 < Type 90
+2015 LHD Izumo Class < Osumi Class
+2016 LT Type 16 MCV < Type 87
+2017 LMR F-35A Lightning II
+2019 SPG Type 19 < Type 75
+2021 DD Maya Class < Asagiri Class
+2022 FF Mogami Class < Abukuma Class
+2022 SSK Taigei Class < Harushio Class
+?2025 CVL F-35B Lightning II
+?2028 IFV Type 24 Wheeled IFV < Type 89
+
+[KOR]
+2001 MBT K1A1 < K1
+2005 FF Incheon Class (FFX) < Ulsan Class
+2008 SPG K9 Thunder < M109A6 Paladin
+2008 DD Sejong the Great Class < Gwanggaeto the Great Class
+2009 IFV K21 < BMP-3
+2014 MRF F-15K Slam Eagle < F-4E Phantom II Peace Pheasant
+2014 MBT K2 Black Panther < K1
+2016 AH AH-64E Apache < AH-1 Cobra
+2016 SPAA K30 Biho < KIFV Vulcan SPAAG
+2019 LMR F-35A Lightning II
+2021 SSK Dosan Ahn Changho Class < Jang Bogo Class
+2023 MLRS K239 Chunmoo < K-136
+?2026 ASF KF-21 Boramae < F-15C Eagle
+
+[POL]
+2003 LT Rosomak < BRDM-2
+2006 LMR F-16C Blk 52+ < MiG-21bis
+2008 APC Rosomak APC < OT-64
+2012 TRA C-295M < Airbus C-295
+2015 MBT Leopard 2A5 < T-72M1
+2016 SPG AHS Krab < ShKH vz. 77 DANA
+2020 MBT PT-91 Twardy < T-72M1
+2022 MBT M1A2 SEPv3 < M1A2 SEP
+2023 MBT K2PL < T-72M1
+2023 MLRS K239 Chunmoo < RM-70
+2023 LCAS FA-50PL < PZL TS-11 Iskra
+2024 AH AH-64E Apache < Mi-24V
+?2025 IFV Borsuk < BWP-1
+?2026 LMR F-35A Husarz < MiG-21bis
+?2028 FF Miecznik Class < Oliver Hazard Perry Class
+
+[ITA]
+2004 MRF Eurofighter Typhoon < Typhoon Tranche 1
+2007 SSK Todaro Class < Sauro Class
+2008 CV Cavour Class < Giuseppe Garibaldi Class
+2008 DD Andrea Doria Class < Durand de la Penne Class
+2013 FF Bergamini Class (FREMM) < Maestrale Class
+2014 TRA C-27J Spartan < Aeritalia G.222
+2017 LMR F-35A Lightning II
+2018 CVL F-35B Lightning II
+2019 IFV VBM Freccia < Dardo
+2022 LT Centauro II < B1 Centauro
+2022 LHD Trieste Class < San Giorgio Class
+?2026 MBT Ariete AMV < Ariete
+?2028 AH AW249 Fenice < A-129 Mangusta
+
+[SPR]
+2004 FF Álvaro de Bazán Class < Oliver Hazard Perry Class
+2006 MBT Leopard 2E < Leopard 2A4
+2008 MRF Eurofighter Typhoon < Typhoon Tranche 1
+2010 LHD Juan Carlos I Class < Príncipe de Asturias Class
+2014 AH Tigre HAD-E < SA-342 Gazelle
+2016 TRA A400M Atlas < CASA/IPTN CN-235
+2023 SSK S-80 Plus Class < Agosta Class
+?2025 APC Dragón VCR 8x8 < M113
+?2028 FF Bonifaz Class (F-110) < Oliver Hazard Perry Class
+
+[HOL]
+2007 LHD Johan de Witt
+2006 IFV CV9035NL < YPR-765
+2002 CG De Zeven Provincien Class
+2010 SPG PzH 2000NL < M109A3
+2012 LT Fennek < YPR-765
+2013 FF Holland Class < Karel Doorman Class
+2014 APC Boxer < YPR-765 pri.50
+2019 LMR F-35A Lightning II
+2022 AH AH-64E Apache < AH-64D Apache Longbow
+2023 MLRS PULS < M270
+?2028 SSK Orka Class < Walrus Class
+
+[UKR]
+2003 MBT T-84U Oplot < T-64BV
+2010 APC BTR-4 Bucephalus < BTR-70
+2017 MBT T-64BM Bulat < T-64BV
+2017 MBT T-84 Oplot-M < T-64BV
+2018 FF Hetman Sahaidachny Class < Pr. 11351 'Nerey'
+2019 UAV Bayraktar TB2 < RQ-1 Predator
+2022 MLRS M142 HIMARS < BM-27 Uragan
+2022 SPG M109A6 Paladin < 2S3M Akatsiya
+2022 SPAA FlakPz Gepard 1A2 < 9K37M Buk-M1
+2023 IFV M2A2 ODS Bradley < BMP-2
+2023 MBT Leopard 2A6 < T-64BV
+2023 SPG CAESAR < 2S3M Akatsiya
+2024 LMR F-16AM < MiG-29 Fulcrum
+2024 MBT M1A1 SA Abrams < T-64BV
+?2025 LF Mirage 2000-5F < MiG-29 Fulcrum
+?2026 FF Hetman Ivan Mazepa Class < Pr. 11351 'Nerey'
+
+[SYR]
+2010 SPAA Pantsir-S1 < 9K33M2 Osa-AK
+2016 MBT T-90A < T-72M1
+2017 MBT T-62M < T-72M1
+2018 IFV BMP-2M < BMP-2
+2019 MLRS TOS-1A < BM-27 Uragan
+2020 LMR MiG-29SMT < MiG-21bis
+
+[IRQ]
+2005 APC M1117 ASV < OT-64
+2008 IFV BMP-1
+2010 MBT M1A1 SA Abrams < T-72A
+2011 AH Mi-35M < Hughes 500D
+2014 LMR F-16IQ Block 52 < F-7 Airguard
+2014 LCAS Su-25 < Su-25
+2016 MBT T-90S < T-72A
+2016 TRA C-130J Super Hercules < An-12
+2017 LCAS L-159 ALCA < Su-25
+2018 IFV BMP-3
+
+[SAU]
+2006 MBT M1A2S Abrams < M1A2 Abrams
+2008 IFV M2A2 ODS Bradley < AMX-10P
+2009 MRF Eurofighter Typhoon < Typhoon Tranche 1
+2010 FF Al Riyadh Class < Al Madinah Class
+2013 AH AH-64D Apache Longbow < AH-64A Apache
+2016 MRF F-15SA Eagle < F-15S Eagle
+2018 IFV LAV-25
+2018 SPG CAESAR < AMX-30 AuF1
+?2025 CORV Avante 2200 Class < Badr Class
+?2026 FF Multi-Mission Surface Combatant < Al Madinah Class
+
+[NKO]
+2002 MBT Ch'ŏnma-ho V < T-55A
+2010 MBT P'okp'ung-ho < T-55A
+2014 MLRS KN-25 < M-1985
+2016 SSK Sinpo Class
+2020 MBT Ch'ŏnma-20 < T-55A
+2021 APC M-2010 < M-1992
+2023 SSBN Hero Kim Kun Ok Class < Romeo Class
+?2026 UAV Saetbyol-4 < RQ-1 Predator
+
+[TAI]
+2003 DD Kee-Lung Class < Gearing Class (Taiwanese Modernization)
+2009 APC CM-32 Yunpao < M113
+2013 AH AH-64E Apache < AH-1 Cobra
+2014 CORV Tuo Chiang Class < Kang Ding Class
+2018 LMR F-16V Block 70 < F-16A Blk 20
+2022 SPG M109A7 Paladin < M109A3
+2023 MLRS M142 HIMARS < M270
+2024 MBT M1A2T Abrams < CM-11
+?2025 SSK Hai Kun Class < Hai Lung Class
+
+# Retirements: YEAR CODE -  (the type leaves the page from that year until a new design arrives)
+[USA]
+2006 BB -
+2009 CVMPA -
+2015 FF -
+[ENG]
+2006 BMB -
+2007 LCAS -
+2006 CVL -
+2011 LMR -
+2019 CAS -
+2011 LRMP -
+[FRA]
+2010 CG -
+2007 CVMR -
+[GER]
+2003 LF -
+2014 LCAS -
+2013 MRF -
+[ITA]
+2004 LF -
+2011 CG -
+[SPR]
+2014 MRF -
+[RAJ]
+2017 CV -
+2016 CVL -
+2006 BMB -
+[TUR]
+2013 LF -
+2020 MRF -
+[POL]
+2004 MRF -
+[SYR]
+2012 ASF -
+[IRQ]
+2003 LF -
+2003 ASF -
+2003 CAS -
+2003 MRF -
+2003 LMR -
+2003 LCAS -
+[UKR]
+2005 BMB -
+[ENG]
+2011 ASF -
+2018 LHD Albion Class
+[ITA]
+2004 ASF -

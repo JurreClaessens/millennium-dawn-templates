@@ -11,7 +11,9 @@ Live site: GitHub Pages, served from `docs/`.
 - `gen.js` – converts and checks every template against Millennium Dawn's slot rules and writes `out/<nation>.html`.
 - `hub.js` – the nation index.
 - `data/md-equipment.json` – every equipment type, role, hull and designer slot in the playset, after load order (`tools/scan_equipment.py`).
-- `equip.js` – builds the Equipment types page from it.
+- `data/md-designs.json` – Millennium Dawn's named designs, module tech years and each nation's 2000 order of battle (`tools/scan_variants.py`, `tools/scan_designs.py`).
+- `data/equip-later.txt` – designs each nation adopts after 2000, and retirements.
+- `data/nation-equipment.json` – per nation, per vehicle type, the design for each year (`python -I tools/build_equipment.py`), shown on each nation page's Equipment designs tab.
 - `build-pages.js` – copies everything into `docs/` for GitHub Pages.
 
 ```

@@ -19,6 +19,8 @@ const U = Object.fromEntries(Object.entries(CODES).map(([k, [id, c]]) => [k, [MD
 // Names can repeat (NCE calls both H_Engi_Comp and H_Engi_Bat "Heavy Engineer Battalion"): support units win.
 const byName = {}; for (const [id, u] of Object.entries(MD)) if (!byName[u.name] || u.kind !== "bat") byName[u.name] = { id, ...u };
 const LAST = 2030;
+// Equipment designs per nation (tools/build_equipment.py).
+const EQD = require("./data/nation-equipment.json");
 const esc = s => String(s).replace(/[&<>"']/g, c => "&#" + c.charCodeAt(0) + ";");
 const grp = c => U[c[2][0]][2];
 
@@ -177,13 +179,26 @@ function hqHTML(n) {
   <div class="cw"><div class="cols c3">${h.cols.map(col).join("") + empty.repeat(3 - h.cols.length)}</div></div></div></section>`;
 }
 
+// Slot names the mod files leave empty.
+function slotLabel(s) {
+  const F = { fixed_ship_battery_slot: "Main battery", fixed_ship_fire_control_system_slot: "Fire control", fixed_ship_radar_slot: "Radar", fixed_ship_engine_slot: "Engine", ammunition_load_slot: "Ammunition", reload_type_slot: "Loading system" };
+  let m;
+  if (F[s]) return F[s];
+  if ((m = s.match(/^(front|mid|rear)_(\d)_custom_slot$/))) return m[1][0].toUpperCase() + m[1].slice(1) + " slot " + m[2];
+  if ((m = s.match(/^special_(?:slot_)?type_(?:slot_)?(\d)$/))) return "Special " + m[1];
+  if ((m = s.match(/^fixed_auxiliary_weapon_slot_(\d)$/))) return "Secondary weapon " + m[1];
+  return s.replace(/_slot|_type|fixed_/g, " ").replace(/_/g, " ").trim().replace(/^./, c => c.toUpperCase());
+}
 function page(n) {
   const used = new Set();
   n.eras.forEach(e => e.T.forEach(t => t.cols.forEach(c => c[2].forEach(b => used.add(b)))));
   const Uused = Object.fromEntries(Object.entries(U).filter(([k]) => used.has(k)));
   const notes = [...COMMON, ...(n.notes || [])];
   const nT = n.eras.reduce((s, e) => s + e.T.filter(t => t.st !== "same").length, 0);
-  const search = `Build sheets of ${n.army} division templates for the Hearts of Iron IV mod Millennium Dawn, from 2000 to 2030. A year slider picks the reform era, and each template is drawn as the designer's grid: regiment columns of battalion tiles, regimental support slots and a division support list, with a tick box to mark it built. Also called a template guide or order of battle cheat sheet.`;
+  const eq = EQD.nations[n.code] || {};
+  const MN = {}, SL = {};
+  Object.values(eq).forEach(es => es.forEach(e => e.m.forEach(([s, m]) => { MN[m] = EQD.modname[m] || m; SL[s] = EQD.slotname[s] || slotLabel(s); })));
+  const search = `Build sheets of ${n.army} division templates for the Hearts of Iron IV mod Millennium Dawn, from 2000 to 2030. A year slider picks the reform era, and each template is drawn as the designer's grid: regiment columns of battalion tiles, regimental support slots and a division support list, with a tick box to mark it built. An Equipment designs tab shows, for the same year, one real tank, vehicle, helicopter, plane and ship design per type with its hull and designer modules. Also called a template guide or order of battle cheat sheet.`;
   return `<!DOCTYPE html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -271,11 +286,19 @@ footer h2{color:#fff;font-size:30px;margin-bottom:10px}
 footer ul{margin:0;padding-left:20px;max-width:80ch}
 footer li{margin-bottom:6px}
 :focus-visible{outline:3px solid var(--a);outline-offset:2px}
+.tabs{display:flex;gap:6px;margin-top:14px;flex-wrap:wrap}
+.tabs button{font:700 18px "Barlow Condensed",Barlow,sans-serif;min-height:44px;padding:6px 18px;border-radius:8px 8px 0 0;border:1px solid var(--line);border-bottom:0;background:var(--slot);color:var(--ink);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--p);border-color:var(--p);color:#fff}
+h2.grp{font-size:clamp(30px,4.4vw,42px);margin-top:28px;padding-bottom:6px;border-bottom:3px solid var(--p);scroll-margin-top:64px}
+.mods{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,180px),1fr));gap:6px;align-content:start}
+.md{border-radius:5px;padding:6px 9px;font-size:14px;font-weight:600;line-height:1.25;color:#fff;min-height:52px}
+.md small{display:block;font-weight:500;font-size:12px;opacity:.85;margin-bottom:2px}
+.kw{background:#8a2a2a}.ka{background:#3d4f66}.km{background:#3e5c40}.ks{background:#5a4580}.kx{background:#5a5f68}
 </style></head><body>
 <header class="band"><div class="in">
 <h1>${esc(n.h1)}</h1>
 <p>${esc(n.intro)}</p>
-<ol class="steps">
+<ol class="steps" id="steps">
 <li>Make all the new templates first. Keep the old ones for now.</li>
 <li>Move each division to its new template (select the division, then change its template).</li>
 <li>Delete the old templates. Delete stays greyed out while any division still uses one.</li>
@@ -286,6 +309,7 @@ footer li{margin-bottom:6px}
 <div class="ctl"><button id="dn" aria-label="Previous year">−</button><input type="range" id="yr" min="2000" max="${LAST}" step="1" value="2000" aria-label="Year"><button id="up" aria-label="Next year">+</button></div>
 <div class="eras" id="eras"></div>
 <p class="chg" id="chg"></p>
+<div class="tabs" id="tabs" role="tablist"><button role="tab" data-t="div" aria-selected="true">Division templates</button><button role="tab" data-t="eq" aria-selected="false">Equipment designs</button></div>
 </div></div>
 <nav><div class="scroll" id="nav"></div></nav>
 <main class="band" style="padding-top:20px"><div class="in">
@@ -314,6 +338,37 @@ const eraIx=y=>{let k=0;ERAS.forEach((e,i)=>{if(e.from<=y)k=i});return k};
 const did=(t,k)=>k?t.id+"@"+ERAS[k].from:t.id;
 const tname=(t,i,k)=>TAG+(k?String(ERAS[k].from).slice(2):"")+" "+String(i+1).padStart(2,"0")+" "+t.name;
 const ST={new:"New",updated:"Updated",same:"Unchanged"};
+const EQ=${JSON.stringify(eq)},MN=${JSON.stringify(MN)},SL=${JSON.stringify(SL)},RL=${JSON.stringify(EQD.roles)},GROUPS=["Ground","Helicopters","Air","Carrier air","Naval"];
+const TABKEY=YKEY.replace("year","tab");
+let tab="div";try{tab=localStorage.getItem(TABKEY)||"div"}catch(e){}
+if(location.hash==="#equipment")tab="eq";
+const kind=s=>/armament|weapon|gun|battery|missile|torpedo|mount|hardpoint|ammo|bay|warhead|vls|ciws|cannon|rocket|bomb|atgm|mortar|howitzer/i.test(s)?"kw":/armor|armour|defen|protect|countermeasure/.test(s)?"ka":/engine|suspension|propulsion|power/.test(s)?"km":/radar|sensor|avionic|fire_control|sonar|cockpit|guidance/.test(s)?"ks":"kx";
+const eqAt=(es,y)=>{let e=null,i=-1;es.forEach((x,j)=>{if(x.y<=y){e=x;i=j}});return [e,i]};
+function eqSection(code,es){
+ const [e,i]=eqAt(es,year);if(!e||!e.n)return "";
+ const next=es[i+1],id="eq:"+e.n,lab=RL[code][0];
+ const status=e.y>2000?(e.y===year?'<span class="st new">New in '+e.y+'</span>':'<span class="st">Since '+e.y+'</span>'):"";
+ const src=e.src==="start"?(e.m.length?"Millennium Dawn's own design, in service at the start":"In service at the start. Millennium Dawn gives it no designer modules (a fixed model)"):e.src==="md"?"Millennium Dawn's own design (from a focus or decision)":"Suggested design: "+(e.base?"the modules of "+esc(e.base)+", ":"")+"moved to the newest hull and modules unlocked by "+Math.min(e.y,2030);
+ const tiles=e.m.map(([s,m])=>'<div class="md '+kind(s.replace(/_\d*_?custom_slot|_slot.*$/,'')+' '+m)+'"><small>'+esc(SL[s]||s)+'</small>'+esc(MN[m]||m)+'</div>').join("");
+ const side='<div class="sup"><h3>Hull</h3><ul><li>'+esc(e.hn||"—")+(e.hy?"<small>"+e.hy+"</small>":"")+'</li></ul>'+
+  (e.maker?'<h3 style="margin-top:12px">Built by</h3><ul><li>'+esc(e.maker)+'</li></ul>':"")+
+  (e.o&&e.o.length&&e.src==="start"?'<h3 style="margin-top:12px">Also in service</h3><ul>'+e.o.map(o=>'<li class="o">'+esc(o[0])+'<small>'+o[1]+'</small></li>').join("")+'</ul>':"")+'</div>';
+ return '<section class="t" id="eq-'+code+'"><div class="th"><div><h2><b>'+esc(lab)+'</b>'+esc(e.n)+(e.plan?'<span class="pl">planned</span>':"")+status+'</h2><p class="eg">'+src+'.</p></div>'+
+  '<label class="ck"><input type="checkbox" data-id="'+esc(id)+'" '+(done[id]?"checked":"")+'> Built in game</label></div>'+
+  '<div class="name">Design name <code>'+esc(e.n)+'</code><button class="copy" data-n="'+esc(e.n)+'">Copy</button></div>'+
+  '<div class="d">'+side+'<div class="mods">'+(tiles||'<p class="eg">No designer modules: pick this model in the production menu.</p>')+'</div></div>'+
+  (next?'<p class="note">'+(next.n?'Next: '+esc(next.n)+' in '+next.y+(next.plan?" (planned)":""):'Retired in '+next.y)+'.</p>':"")+'</section>';
+}
+function drawEq(){
+ const parts=GROUPS.map(g=>{const s=Object.keys(EQ).filter(c=>RL[c][1]===g).map(c=>eqSection(c,EQ[c])).join("");return s?'<h2 class="grp" id="g-'+g.replace(/ /g,"")+'">'+g+'</h2>'+s:""});
+ $("key").innerHTML='<span><i class="kw"></i>Weapons</span><span><i class="ka"></i>Armour and defence</span><span><i class="km"></i>Engine and mobility</span><span><i class="ks"></i>Sensors and electronics</span><span><i class="kx"></i>Other</span>';
+ $("list").innerHTML=parts.join("")||'<p class="eg">No designs for this year.</p>';
+ $("nav").innerHTML=GROUPS.filter(g=>$("g-"+g.replace(/ /g,""))).map(g=>'<a href="#g-'+g.replace(/ /g,"")+'">'+g+'</a>').join("");
+}
+function setTab(t){tab=t;try{localStorage.setItem(TABKEY,t)}catch(e){}
+ document.querySelectorAll("#tabs button").forEach(b=>b.setAttribute("aria-selected",b.dataset.t===t));
+ $("steps").hidden=t!=="div";draw()}
+
 
 const col=c=>{
  const [role,ex,bat,rs]=c, n=bat.length;
@@ -333,6 +388,7 @@ function draw(){
  $("eras").innerHTML=ERAS.map((e,i)=>\`<button style="--w:\${e.to-e.from+1}" class="\${i==k?"on":""} \${e.plan?"plan":""}" data-y="\${e.from}" title="\${esc(e.label)} (\${e.from}–\${e.to})" aria-pressed="\${i==k}">\${e.from}</button>\`).join("");
  const nw=E.T.filter(t=>t.st=="new").length,up=E.T.filter(t=>t.st=="updated").length;
  $("chg").textContent=k?\`Since \${ERAS[k-1].from}: \${nw} new, \${up} updated, \${E.T.length-nw-up} unchanged\${E.gone.length?". Retired: "+E.gone.join(", "):""}.\`:\`\${E.T.length} templates at the start of the game.\`;
+ if(tab==="eq"){drawEq();return}
  const used=new Set();E.T.forEach(t=>t.cols.forEach(c=>c[2].forEach(b=>used.add(b))));
  $("key").innerHTML=Object.entries(U).filter(([u])=>used.has(u)).map(([u,[l,c]])=>\`<span><i style="background:\${c}"></i>\${esc(l)}</span>\`).join("");
  $("list").innerHTML=E.T.map((t,i)=>{
@@ -348,13 +404,15 @@ function draw(){
  const hb=document.querySelector('[data-id="hq"]');if(hb)hb.checked=!!done.hq;
  nav(k);
 }
-const setY=y=>{const old=eraIx(year);year=Math.max(2000,Math.min(${LAST},y));save();if(eraIx(year)!==old)draw();else{$("yv").textContent=year;$("yr").value=year;$("es").textContent=ERAS[old].from+"–"+ERAS[old].to+". "+ERAS[old].sum}};
+const setY=y=>{const old=eraIx(year);year=Math.max(2000,Math.min(${LAST},y));save();if(eraIx(year)!==old||tab==="eq")draw();else{$("yv").textContent=year;$("yr").value=year;$("es").textContent=ERAS[old].from+"–"+ERAS[old].to+". "+ERAS[old].sum}};
+document.querySelectorAll("#tabs button").forEach(b=>b.setAttribute("aria-selected",b.dataset.t===tab));$("steps").hidden=tab!=="div";
 draw();
+$("tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b)setTab(b.dataset.t)});
 $("yr").addEventListener("input",e=>setY(+e.target.value));
 $("dn").addEventListener("click",()=>setY(year-1));
 $("up").addEventListener("click",()=>setY(year+1));
 $("eras").addEventListener("click",e=>{const b=e.target.closest("button");if(b)setY(+b.dataset.y)});
-document.addEventListener("change",e=>{const id=e.target.dataset.id;if(!id)return;done[id]=e.target.checked;save();nav(eraIx(year))});
+document.addEventListener("change",e=>{const id=e.target.dataset.id;if(!id)return;done[id]=e.target.checked;save();if(tab==="div")nav(eraIx(year))});
 document.addEventListener("click",async e=>{const b=e.target.closest(".copy");if(!b)return;try{await navigator.clipboard.writeText(b.dataset.n);b.textContent="Copied"}catch(x){b.textContent="Select and copy"}setTimeout(()=>b.textContent="Copy",1500)});
 addEventListener("claude:export",e=>e.detail.setRows("#list",ERAS.flatMap((E,k)=>E.T.map((t,i)=>({Era:E.from+"–"+E.to+" "+E.label,Template:tname(t,i,k),Status:k?ST[t.st]:"Start",Columns:t.cols.map((c,j)=>\`Col \${j+1} \${c[0]}\${c[1]?" ("+c[1]+")":""}: \${c[2].map(b=>U[b][0]).join(", ")}\${c[3].length?" + regiment support: "+c[3].join(", "):""}\`).join(" | "),"Division support":t.sup.map(s=>s.n+(s.o?" (optional)":"")).join(", "),Built:done[did(t,k)]?"yes":"no"}))).concat([{Era:"All eras",Template:HQT,Status:"Army HQ",Columns:HQD.cols.map((c,j)=>"Col "+(j+1)+" "+c[0]+" ("+c[1]+"): "+c[2].join(", ")).join(" | "),"Division support":HQD.sup.map(s=>s.n+(s.o?" (optional)":"")).join(", "),Built:done.hq?"yes":"no"}])));
 }
