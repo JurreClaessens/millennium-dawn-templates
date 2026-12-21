@@ -1,0 +1,1126 @@
+{
+ "combat_service_support_company": {
+  "name": "Combat Service Support Battalion",
+  "group": "support",
+  "kind": "div",
+  "abg": [],
+  "src": "MD",
+  "para": true,
+  "tech": true
+ },
+ "helicopter_combat_service_support": {
+  "name": "Helicopter Combat Service Support Squadron",
+  "group": "support",
+  "kind": "div",
+  "abg": [],
+  "src": "MD",
+  "para": false,
+  "tech": true
+ },
+ "combat_maintenance_company": {
+  "name": "Maintenance Company",
+  "group": "support",
+  "kind": "div",
+  "abg": [],
+  "src": "MD",
+  "para": true,
+  "tech": true
+ },
+ "airmobile_maintenance_company": {
+  "name": "Airmobile Maintenance Company",
+  "group": "support",
+  "kind": "div",
+  "abg": [],
+  "src": "MD",
+  "para": false,
+  "tech": true
+ },
+ "L_Engi_Comp": {
+  "name": "Engineer Company",
+  "group": "support",
+  "kind": "div",
+  "abg": [],
+  "src": "MD",
+  "para": true,
+  "tech": false
+ },
+ "H_Engi_Comp": {
+  "name": "Heavy Engineer Company",
+  "group": "support",
+  "kind": "div",
+  "abg": [],
+  "src": "MD",
+  "para": false,
+  "tech": false
+ },
+ "communications_company": {
+  "name": "Communications Company",
+  "group": "support",
+  "kind": "div",
+  "abg": [],
+  "src": "MD",
+  "para": true,
+  "tech": false
+ },
+ "military_police_attachment": {
+  "name": "Military Police Detachment",
+  "group": "support",
+  "kind": "div",
+  "abg": [],
+  "src": "MD",
+  "para": false,
+  "tech": false
+ },
+ "pathfinder_company": {
+  "name": "Pathfinder Platoon",
+  "group": "support",
+  "kind": "div",
+  "abg": [
+   "airborne_infantry",
+   "airmobile"
+  ],
+  "src": "MD",
+  "para": true,
+  "tech": true
+ },
+ "L_Ranger_Recce_Comp": {
+  "name": "Ranger Recce Platoon",
+  "group": "support",
+  "kind": "div",
+  "abg": [
+   "special_forces"
+  ],
+  "src": "MD",
+  "para": false,
+  "tech": false
+ },
+ "Drone_Recce_Comp": {
+  "name": "Unmanned Recce Platoon",
+  "group": "support",
+  "kind": "div",
+  "abg": [
+   "mobile",
+   "armor"
+  ],
+  "src": "MD",
+  "para": true,
+  "tech": true
+ },
+ "Sniper_company": {
+  "name": "Sniper Platoon",
+  "group": "support",
+  "kind": "div",
+  "abg": [
+   "infantry",
+   "mobile",
+   "armor",
+   "airborne_infantry",
+   "marine_infantry",
+   "special_forces"
+  ],
+  "src": "MD",
+  "para": true,
+  "tech": false
+ },
+ "hq_support_company": {
+  "name": "HQ Support Company",
+  "group": "support",
+  "kind": "hq",
+  "abg": [],
+  "src": "MD",
+  "para": true,
+  "tech": false
+ },
+ "hq_engineer": {
+  "name": "HQ Engineer Company",
+  "group": "support",
+  "kind": "hq",
+  "abg": [],
+  "src": "MD",
+  "para": true,
+  "tech": false
+ },
+ "hq_recon": {
+  "name": "HQ Reconnaissance Company",
+  "group": "support",
+  "kind": "hq",
+  "abg": [],
+  "src": "MD",
+  "para": true,
+  "tech": false
+ },
+ "hq_maintenance": {
+  "name": "HQ Maintenance Company",
+  "group": "support",
+  "kind": "hq",
+  "abg": [],
+  "src": "MD",
+  "para": true,
+  "tech": false
+ },
+ "hq_logistics": {
+  "name": "HQ Logistics Company",
+  "group": "support",
+  "kind": "hq",
+  "abg": [],
+  "src": "MD",
+  "para": true,
+  "tech": false
+ },
+ "hq_naval_liaison": {
+  "name": "HQ Naval Liaison Company",
+  "group": "support",
+  "kind": "hq",
+  "abg": [],
+  "src": "MD",
+  "para": true,
+  "tech": false
+ },
+ "hq_air_liaison": {
+  "name": "HQ Air Liaison Company",
+  "group": "support",
+  "kind": "hq",
+  "abg": [],
+  "src": "MD",
+  "para": true,
+  "tech": false
+ },
+ "hq_specops": {
+  "name": "HQ Special Operations Company",
+  "group": "support",
+  "kind": "hq",
+  "abg": [],
+  "src": "MD",
+  "para": true,
+  "tech": false
+ },
+ "hq_mech": {
+  "name": "HQ Mechanized Infantry Company",
+  "group": "support",
+  "kind": "hq",
+  "abg": [],
+  "src": "MD",
+  "para": true,
+  "tech": false
+ },
+ "hq_mot": {
+  "name": "HQ Motorized Infantry Company",
+  "group": "support",
+  "kind": "hq",
+  "abg": [],
+  "src": "MD",
+  "para": true,
+  "tech": false
+ },
+ "hq_armor": {
+  "name": "HQ Heavy Cavalry Company",
+  "group": "support",
+  "kind": "hq",
+  "abg": [],
+  "src": "MD",
+  "para": true,
+  "tech": false
+ },
+ "hq_infantry": {
+  "name": "HQ Infantry Security Detachment",
+  "group": "infantry",
+  "kind": "hqbat",
+  "abg": [],
+  "src": "MD",
+  "para": false,
+  "tech": false
+ },
+ "hq_Mot_Inf_Bat": {
+  "name": "HQ Motorized Infantry Security Detachment",
+  "group": "mobile",
+  "kind": "hqbat",
+  "abg": [],
+  "src": "MD",
+  "para": false,
+  "tech": false
+ },
+ "hq_Mech_Inf_Bat": {
+  "name": "HQ Mechanized Infantry Security Detachment",
+  "group": "armor",
+  "kind": "hqbat",
+  "abg": [],
+  "src": "MD",
+  "para": false,
+  "tech": false
+ },
+ "hq_Arm_Inf_Bat": {
+  "name": "HQ Armored Security Detachment",
+  "group": "armor",
+  "kind": "hqbat",
+  "abg": [],
+  "src": "MD",
+  "para": false,
+  "tech": false
+ },
+ "hq_Mech_Marine_Bat": {
+  "name": "HQ Marine Security Detachment",
+  "group": "armor",
+  "kind": "hqbat",
+  "abg": [],
+  "src": "MD",
+  "para": false,
+  "tech": false
+ },
+ "hq_Mech_Air_Inf_Bat": {
+  "name": "HQ Air Assault Security Detachment",
+  "group": "armor",
+  "kind": "hqbat",
+  "abg": [],
+  "src": "MD",
+  "para": true,
+  "tech": false
+ },
+ "Militia_Bat": {
+  "name": "Militia ",
+  "group": "militia",
+  "kind": "bat",
+  "abg": [],
+  "src": "MD",
+  "para": false,
+  "tech": false
+ },
+ "Mot_Militia_Bat": {
+  "name": "Motorized Militia",
+  "group": "militia",
+  "kind": "bat",
+  "abg": [],
+  "src": "MD",
+  "para": false,
+  "tech": false
+ },
+ "Mech_Militia_Bat": {
+  "name": "Mechanized Militia",
+  "group": "militia",
+  "kind": "bat",
+  "abg": [],
+  "src": "MD",
+  "para": false,
+  "tech": true
+ },
+ "L_Inf_Bat": {
+  "name": "Light Infantry",
+  "group": "infantry",
+  "kind": "bat",
+  "abg": [],
+  "src": "MD",
+  "para": false,
+  "tech": false
+ },
+ "Mot_Inf_Bat": {
+  "name": "Motorized Infantry",
+  "group": "mobile",
+  "kind": "bat",
+  "abg": [],
+  "src": "MD",
+  "para": false,
+  "tech": false
+ },
+ "Hvy_Mot_Inf_Bat": {
+  "name": "Heavy Motorized Infantry",
+  "group": "mobile",
+  "kind": "bat",
+  "abg": [],
+  "src": "MD",
+  "para": false,
+  "tech": false
+ },
+ "Mech_Inf_Bat": {
+  "name": "Mechanized Infantry",
+  "group": "armor",
+  "kind": "bat",
+  "abg": [],
+  "src": "MD",
+  "para": false,
+  "tech": true
+ },
+ "Arm_Inf_Bat": {
+  "name": "Armored Infantry",
+  "group": "armor",
+  "kind": "bat",
+  "abg": [],
+  "src": "MD",
+  "para": false,
+  "tech": true
+ },
+ "L_Air_Inf_Bat": {
+  "name": "Airborne Infantry",
+  "group": "airborne_infantry",
+  "kind": "bat",
+  "abg": [],
+  "src": "MD",
+  "para": true,
+  "tech": false
+ },
+ "Mot_Air_Inf_Bat": {
+  "name": "Motorized Airborne Infantry",
+  "group": "airborne_infantry",
+  "kind": "bat",
+  "abg": [],
+  "src": "MD",
+  "para": true,
+  "tech": false
+ },
+ "Mech_Air_Inf_Bat": {
+  "name": "Mechanized Airborne Infantry",
+  "group": "airborne_infantry",
+  "kind": "bat",
+  "abg": [],
+  "src": "MD",
+  "para": true,
+  "tech": true
+ },
+ "Arm_Air_Inf_Bat": {
+  "name": "Armored Airborne Infantry",
+  "group": "airborne_infantry",
+  "kind": "bat",
+  "abg": [],
+  "src": "MD",
+  "para": true,
+  "tech": true
+ },
+ "L_Marine_Bat": {
+  "name": "Marine Infantry",
+  "group": "marine_infantry",
+  "kind": "bat",
+  "abg": [],
+  "src": "MD",
+  "para": false,
+  "tech": false
+ },
+ "Mot_Marine_Bat": {
+  "name": "Motorized Marine Infantry",
+  "group": "marine_infantry",
+  "kind": "bat",
+  "abg": [],
+  "src": "MD",
+  "para": false,
+  "tech": false
+ },
+ "Mech_Marine_Bat": {
+  "name": "Mechanized Marine Infantry",
+  "group": "marine_infantry",
+  "kind": "bat",
+  "abg": [],
+  "src": "MD",
+  "para": false,
+  "tech": true
+ },
+ "Arm_Marine_Bat": {
+  "name": "Armored Marine Infantry",
+  "group": "marine_infantry",
+  "kind": "bat",
+  "abg": [],
+  "src": "MD",
+  "para": false,
+  "tech": true
+ },
+ "L_Air_assault_Bat": {
+  "name": "Air Assault Infantry",
+  "group": "airmobile",
+  "kind": "bat",
+  "abg": [],
+  "src": "MD",
+  "para": false,
+  "tech": false
+ },
+ "air_assault_arty_Bat": {
+  "name": "Airmobile Artillery Battery",
+  "group": "airmobile",
+  "kind": "bat",
+  "abg": [],
+  "src": "MD",
+  "para": false,
+  "tech": true
+ },
+ "attack_helo_bat": {
+  "name": "Attack Helicopter Squadron",
+  "group": "airmobile",
+  "kind": "bat",
+  "abg": [],
+  "src": "MD",
+  "para": false,
+  "tech": true
+ },
+ "armor_Bat": {
+  "name": "Tank Company",
+  "group": "armor",
+  "kind": "bat",
+  "abg": [],
+  "src": "MD",
+  "para": false,
+  "tech": true
+ },
+ "L_arm_Bat": {
+  "name": "Light Tank Company",
+  "group": "armor",
+  "kind": "bat",
+  "abg": [],
+  "src": "MD",
+  "para": false,
+  "tech": true
+ },
+ "A_L_arm_Bat": {
+  "name": "Airborne Light Tank Company",
+  "group": "airborne_infantry",
+  "kind": "bat",
+  "abg": [],
+  "src": "MD",
+  "para": true,
+  "tech": true
+ },
+ "Arty_Bat": {
+  "name": "Artillery Battery",
+  "group": "combat_support",
+  "kind": "bat",
+  "abg": [],
+  "src": "MD",
+  "para": true,
+  "tech": false
+ },
+ "SP_Arty_Bat": {
+  "name": "SP Artillery Battery",
+  "group": "combat_support",
+  "kind": "bat",
+  "abg": [],
+  "src": "MD",
+  "para": false,
+  "tech": true
+ },
+ "SP_R_arty_Bat": {
+  "name": "SP Rocket Battery",
+  "group": "combat_support",
+  "kind": "bat",
+  "abg": [],
+  "src": "MD",
+  "para": false,
+  "tech": true
+ },
+ "SP_AA_Bat": {
+  "name": "SP Anti-Air Battery",
+  "group": "combat_support",
+  "kind": "bat",
+  "abg": [],
+  "src": "MD",
+  "para": false,
+  "tech": true
+ },
+ "L_Ranger_Bat": {
+  "name": "Rangers",
+  "group": "special_forces",
+  "kind": "bat",
+  "abg": [],
+  "src": "MD",
+  "para": false,
+  "tech": false
+ },
+ "L_Marine_Cdo_Bat": {
+  "name": "Marine Commandos",
+  "group": "special_forces",
+  "kind": "bat",
+  "abg": [],
+  "src": "MD",
+  "para": false,
+  "tech": true
+ },
+ "Special_Forces": {
+  "name": "Special Operation Forces",
+  "group": "special_forces",
+  "kind": "bat",
+  "abg": [],
+  "src": "MD",
+  "para": true,
+  "tech": false
+ },
+ "Light_Mech_Inf_Bat": {
+  "name": "Understrength Mechanized Infantry Battalion",
+  "group": "support",
+  "kind": "none",
+  "abg": [],
+  "src": "MD",
+  "para": false,
+  "tech": true
+ },
+ "Light_Arm_Inf_Bat": {
+  "name": "Understrength Armored Infantry Battalion",
+  "group": "support",
+  "kind": "none",
+  "abg": [],
+  "src": "MD",
+  "para": false,
+  "tech": true
+ },
+ "Light_L_Air_assault_Bat": {
+  "name": "Understrength Air Assault Infantry Battalion",
+  "group": "support",
+  "kind": "none",
+  "abg": [],
+  "src": "MD",
+  "para": false,
+  "tech": false
+ },
+ "Light_attack_helo_bat": {
+  "name": "Understrength Attack Helicopter Regiment",
+  "group": "support",
+  "kind": "none",
+  "abg": [],
+  "src": "MD",
+  "para": false,
+  "tech": true
+ },
+ "Light_armor_Bat": {
+  "name": "Understrength Tank Battalion",
+  "group": "support",
+  "kind": "none",
+  "abg": [],
+  "src": "MD",
+  "para": false,
+  "tech": true
+ },
+ "Light_L_arm_Bat": {
+  "name": "Understrength Light Tank Battalion",
+  "group": "support",
+  "kind": "none",
+  "abg": [],
+  "src": "MD",
+  "para": false,
+  "tech": true
+ },
+ "Light_SP_Arty_Bat": {
+  "name": "Understrength Self-Propelled Artillery Battalion",
+  "group": "support",
+  "kind": "none",
+  "abg": [],
+  "src": "MD",
+  "para": false,
+  "tech": true
+ },
+ "Light_SP_R_arty_Bat": {
+  "name": "Understrength Self-Propelled Rocket Artillery Battalion",
+  "group": "support",
+  "kind": "none",
+  "abg": [],
+  "src": "MD",
+  "para": false,
+  "tech": true
+ },
+ "Light_SP_AA_Bat": {
+  "name": "Understrength Self-Propelled Air Defence Battalion",
+  "group": "support",
+  "kind": "none",
+  "abg": [],
+  "src": "MD",
+  "para": true,
+  "tech": true
+ },
+ "Arty_Battery": {
+  "name": "Artillery Platoon",
+  "group": "support",
+  "kind": "reg",
+  "abg": [
+   "militia",
+   "infantry",
+   "airborne_infantry",
+   "marine_infantry"
+  ],
+  "src": "MD",
+  "para": true,
+  "tech": false
+ },
+ "SP_R_arty_battery": {
+  "name": "SP Rocket Platoon",
+  "group": "support",
+  "kind": "reg",
+  "abg": [
+   "mobile",
+   "armor",
+   "marine_infantry"
+  ],
+  "src": "MD",
+  "para": false,
+  "tech": true
+ },
+ "SP_arty_battery": {
+  "name": "SP Artillery Platoon",
+  "group": "support",
+  "kind": "reg",
+  "abg": [
+   "mobile",
+   "armor",
+   "marine_infantry"
+  ],
+  "src": "MD",
+  "para": false,
+  "tech": true
+ },
+ "SP_AA_Battery": {
+  "name": "SP Anti-Air Platoon",
+  "group": "support",
+  "kind": "reg",
+  "abg": [
+   "mobile",
+   "combat_support",
+   "armor",
+   "marine_infantry",
+   "airborne_infantry"
+  ],
+  "src": "MD",
+  "para": true,
+  "tech": true
+ },
+ "air_assault_arty_battery": {
+  "name": "Airmobile Artillery Platoon",
+  "group": "support",
+  "kind": "reg",
+  "abg": [
+   "airmobile"
+  ],
+  "src": "MD",
+  "para": false,
+  "tech": true
+ },
+ "armor_Comp": {
+  "name": "Tank Platoon",
+  "group": "support",
+  "kind": "reg",
+  "abg": [
+   "infantry",
+   "mobile",
+   "marine_infantry"
+  ],
+  "src": "MD",
+  "para": false,
+  "tech": true
+ },
+ "attack_helo_comp": {
+  "name": "Attack Helicopter Flight",
+  "group": "support",
+  "kind": "reg",
+  "abg": [
+   "infantry",
+   "mobile",
+   "airmobile",
+   "armor",
+   "marine_infantry"
+  ],
+  "src": "MD",
+  "para": false,
+  "tech": true
+ },
+ "drone_tactical_company": {
+  "name": "FPV Drone Platoon",
+  "group": "support",
+  "kind": "reg",
+  "abg": [],
+  "src": "MD",
+  "para": true,
+  "tech": true
+ },
+ "Militia_Recce_Comp": {
+  "name": "Militia Recce Platoon",
+  "group": "support",
+  "kind": "reg",
+  "abg": [
+   "militia"
+  ],
+  "src": "MD",
+  "para": false,
+  "tech": false
+ },
+ "L_Recce_Comp": {
+  "name": "Infantry Recce Platoon",
+  "group": "support",
+  "kind": "reg",
+  "abg": [
+   "infantry",
+   "combat_support",
+   "airborne_infantry",
+   "marine_infantry",
+   "special_forces"
+  ],
+  "src": "MD",
+  "para": true,
+  "tech": false
+ },
+ "Mot_Recce_Comp": {
+  "name": "Motorized Recce Platoon",
+  "group": "support",
+  "kind": "reg",
+  "abg": [
+   "mobile",
+   "combat_support",
+   "marine_infantry",
+   "airborne_infantry"
+  ],
+  "src": "MD",
+  "para": true,
+  "tech": false
+ },
+ "Mech_Recce_Comp": {
+  "name": "Mechanized Recce Platoon",
+  "group": "support",
+  "kind": "reg",
+  "abg": [
+   "armor",
+   "combat_support",
+   "marine_infantry",
+   "airborne_infantry"
+  ],
+  "src": "MD",
+  "para": true,
+  "tech": true
+ },
+ "Arm_Recce_Comp": {
+  "name": "Heavy Mechanized Recce Platoon",
+  "group": "support",
+  "kind": "reg",
+  "abg": [
+   "armor",
+   "combat_support",
+   "marine_infantry",
+   "airborne_infantry"
+  ],
+  "src": "MD",
+  "para": true,
+  "tech": true
+ },
+ "armor_Recce_Comp": {
+  "name": "Armored Recce Platoon",
+  "group": "support",
+  "kind": "reg",
+  "abg": [
+   "mobile",
+   "armor",
+   "combat_support",
+   "airborne_infantry"
+  ],
+  "src": "MD",
+  "para": true,
+  "tech": true
+ },
+ "Weapons_company": {
+  "name": "Weapons Company",
+  "group": "support",
+  "kind": "reg",
+  "abg": [
+   "militia",
+   "infantry",
+   "airborne_infantry",
+   "marine_infantry",
+   "special_forces"
+  ],
+  "src": "MD",
+  "para": true,
+  "tech": false
+ },
+ "Heavy_mortar_company": {
+  "name": "Mortar Battery",
+  "group": "support",
+  "kind": "reg",
+  "abg": [
+   "militia",
+   "infantry",
+   "mobile",
+   "armor",
+   "marine_infantry",
+   "special_forces"
+  ],
+  "src": "MD",
+  "para": true,
+  "tech": false
+ },
+ "AT_company": {
+  "name": "Infantry Anti-Tank Platoon",
+  "group": "support",
+  "kind": "reg",
+  "abg": [
+   "militia",
+   "infantry",
+   "airborne_infantry",
+   "marine_infantry",
+   "special_forces"
+  ],
+  "src": "MD",
+  "para": true,
+  "tech": false
+ },
+ "Mot_AT_company": {
+  "name": "Mounted Anti-Tank Battery",
+  "group": "support",
+  "kind": "reg",
+  "abg": [
+   "mobile",
+   "armor",
+   "airborne_infantry",
+   "marine_infantry"
+  ],
+  "src": "MD",
+  "para": true,
+  "tech": false
+ },
+ "AA_company": {
+  "name": "Anti-Air Battery",
+  "group": "support",
+  "kind": "reg",
+  "abg": [
+   "militia",
+   "infantry",
+   "airborne_infantry",
+   "marine_infantry",
+   "special_forces"
+  ],
+  "src": "MD",
+  "para": true,
+  "tech": false
+ },
+ "Combat_engineer_company": {
+  "name": "Combat Engineer Company",
+  "group": "support",
+  "kind": "reg",
+  "abg": [
+   "militia",
+   "infantry",
+   "mobile",
+   "armor",
+   "combat_support",
+   "airborne_infantry",
+   "marine_infantry",
+   "special_forces"
+  ],
+  "src": "MD",
+  "para": true,
+  "tech": false
+ },
+ "amphibious_landing_detachment": {
+  "name": "Naval Landing Detachment",
+  "group": "support",
+  "kind": "reg",
+  "abg": [
+   "marine_infantry",
+   "special_forces"
+  ],
+  "src": "MD",
+  "para": false,
+  "tech": false
+ },
+ "logistics_company": {
+  "name": "Logistics Company",
+  "group": "support",
+  "kind": "div",
+  "abg": [],
+  "src": "NCE",
+  "para": true,
+  "tech": false
+ },
+ "helicopter_logistics_company": {
+  "name": "Helicopter Logistics Company",
+  "group": "support",
+  "kind": "div",
+  "abg": [],
+  "src": "NCE",
+  "para": true,
+  "tech": false
+ },
+ "Military_Police_Bat": {
+  "name": "Motorized Military Police Battalion",
+  "group": "mobile",
+  "kind": "bat",
+  "abg": [],
+  "src": "NCE",
+  "para": false,
+  "tech": false
+ },
+ "Military_Police_Foot_Bat": {
+  "name": "Foot Military Police Battalion",
+  "group": "infantry",
+  "kind": "bat",
+  "abg": [],
+  "src": "NCE",
+  "para": false,
+  "tech": false
+ },
+ "Special_Police_Unit_Bat": {
+  "name": "Special Police Unit Battalion",
+  "group": "infantry",
+  "kind": "bat",
+  "abg": [],
+  "src": "NCE",
+  "para": true,
+  "tech": false
+ },
+ "CTU_Police_Unit_Comp": {
+  "name": "Police Counter-Terrorism Unit",
+  "group": "support",
+  "kind": "div",
+  "abg": [],
+  "src": "NCE",
+  "para": true,
+  "tech": false
+ },
+ "air_recon_Comp": {
+  "name": "Airborne Reconnaissance Company",
+  "group": "support",
+  "kind": "div",
+  "abg": [],
+  "src": "NCE",
+  "para": true,
+  "tech": false
+ },
+ "Mot_Special_Forces_Bat": {
+  "name": "Motorized Special Forces Battalion",
+  "group": "special_forces",
+  "kind": "bat",
+  "abg": [],
+  "src": "NCE",
+  "para": true,
+  "tech": false
+ },
+ "Special_Forces_Air_assault_Bat": {
+  "name": "Special Forces Air Assault Battalion",
+  "group": "special_forces",
+  "kind": "bat",
+  "abg": [],
+  "src": "NCE",
+  "para": true,
+  "tech": false
+ },
+ "medical_company": {
+  "name": "Medical Company",
+  "group": "support",
+  "kind": "div",
+  "abg": [],
+  "src": "NCE",
+  "para": true,
+  "tech": false
+ },
+ "armor_maintenance_comp": {
+  "name": "Armored Maintenance Company",
+  "group": "support",
+  "kind": "div",
+  "abg": [],
+  "src": "NCE",
+  "para": false,
+  "tech": false
+ },
+ "AT_Inf_Bat": {
+  "name": "Light Anti-Tank Battalion",
+  "group": "infantry",
+  "kind": "bat",
+  "abg": [],
+  "src": "NCE",
+  "para": true,
+  "tech": false
+ },
+ "AA_Inf_Bat": {
+  "name": "Light Air-Defence Battalion",
+  "group": "infantry",
+  "kind": "bat",
+  "abg": [],
+  "src": "NCE",
+  "para": true,
+  "tech": false
+ },
+ "H_Engi_Bat": {
+  "name": "Heavy Engineer Battalion",
+  "group": "armor",
+  "kind": "bat",
+  "abg": [],
+  "src": "NCE",
+  "para": true,
+  "tech": false
+ },
+ "Armored_Engi_Bat": {
+  "name": "Armored Engineer Battalion",
+  "group": "armor",
+  "kind": "bat",
+  "abg": [],
+  "src": "NCE",
+  "para": false,
+  "tech": false
+ },
+ "Armored_Engi_Comp": {
+  "name": "Armored Engineer Company",
+  "group": "support",
+  "kind": "div",
+  "abg": [],
+  "src": "NCE",
+  "para": false,
+  "tech": false
+ },
+ "Armoured_Assault_Bridging_Comp": {
+  "name": "Armored Assault Bridging Company",
+  "group": "support",
+  "kind": "div",
+  "abg": [],
+  "src": "NCE",
+  "para": false,
+  "tech": false
+ },
+ "L_Engi_Bat": {
+  "name": "Light Engineer Battalion",
+  "group": "infantry",
+  "kind": "bat",
+  "abg": [],
+  "src": "NCE",
+  "para": true,
+  "tech": false
+ },
+ "Special_naval_assault_team_Comp": {
+  "name": "Naval Combat Demolition Company",
+  "group": "support",
+  "kind": "div",
+  "abg": [],
+  "src": "NCE",
+  "para": false,
+  "tech": false
+ },
+ "Air_Transport_Bat": {
+  "name": "Helicopter Transport Battalion",
+  "group": "infantry",
+  "kind": "bat",
+  "abg": [],
+  "src": "NCE",
+  "para": true,
+  "tech": false
+ },
+ "Transport_Bat": {
+  "name": "Ground Transport Battalion",
+  "group": "mobile",
+  "kind": "bat",
+  "abg": [],
+  "src": "NCE",
+  "para": false,
+  "tech": false
+ },
+ "Mech_HQ_Comp": {
+  "name": "Mechanized Division HQ Company",
+  "group": "support",
+  "kind": "div",
+  "abg": [],
+  "src": "NCE",
+  "para": false,
+  "tech": false
+ },
+ "Arm_HQ_Comp": {
+  "name": "Armored Division HQ Company",
+  "group": "support",
+  "kind": "div",
+  "abg": [],
+  "src": "NCE",
+  "para": false,
+  "tech": false
+ },
+ "Air_HQ_Comp": {
+  "name": "Airmobile Division HQ Company",
+  "group": "support",
+  "kind": "div",
+  "abg": [],
+  "src": "NCE",
+  "para": false,
+  "tech": false
+ }
+}

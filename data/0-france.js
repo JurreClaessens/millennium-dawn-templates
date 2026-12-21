@@ -1,0 +1,48 @@
+// France: the 2000 templates are carried over unchanged from the earlier French page,
+// with the same ids and storage key so ticks already made still show.
+const { S, base, C, x, AT, RC } = require("./h");
+
+module.exports = [
+{code:"fr",tag:"FR",store:"fr01done",army:"French Army",title:"French Army 2000 templates",h1:"France 2000: division templates",p:"#002395",a:"#ed2939",
+ notes:["Chasseurs alpins are Light Infantry: Millennium Dawn has no mountain battalion.",
+  "If a helicopter battalion is not unlocked yet, build the Brigade Aéromobile with Air Assault Infantry in those slots and upgrade it later."],
+ T:[
+ {id:"bb",name:"Brigade Blindée",eg:"2e and 7e Brigade Blindée. Heavy armour: Leclerc tanks, AMX-10P infantry, AuF1 guns.",
+  cols:[C("Tank regiment","e.g. 501e-503e RCC",x("MBT",4),RC),C("Tank regiment","e.g. 6e-12e Cuirassiers",x("MBT",4),RC),C("Mechanised infantry","e.g. 16e BC",x("IFV",4),AT),C("Mechanised infantry","e.g. 35e RI",x("IFV",4),AT),C("Artillery regiment","e.g. 40e RA",x("SPA",4),[])],
+  sup:[...base(),S("@AA",1)]},
+ {id:"blb",name:"Brigade Légère Blindée",eg:"6e Brigade Légère Blindée. Fast wheeled force: AMX-10RC, VAB, towed guns.",
+  cols:[C("Armoured cavalry","1er REC",x("REC",4)),C("Armoured cavalry","1er Spahis",x("REC",4)),C("Infantry","2e REI",x("APC",4),AT),C("Infantry","21e RIMa",x("APC",4),AT),C("Artillery","3e RAMa",x("ART",4))],
+  sup:base()},
+ {id:"blbma",name:"Brigade Légère Blindée de Marine",eg:"9e BLBMa (troupes de marine). Same shape as template 2, with marine regiments.",
+  cols:[C("Armoured cavalry","RICM",x("REC",4)),C("Marine infantry","2e RIMa",x("APC",4),AT),C("Marine infantry","3e RIMa",x("APC",4),AT),C("Artillery","11e RAMa",x("ART",4))],
+  sup:base()},
+ {id:"bp",name:"Brigade Parachutiste",eg:"11e Brigade Parachutiste. Airborne: can paradrop when every battalion is Paratroopers.",
+  cols:[C("Para regiment","1er RCP",x("PARA",4),AT),C("Para regiment","8e RPIMa",x("PARA",4),AT),C("Para regiment","2e REP",x("PARA",4),AT),C("Para regiment","1er RCP / 1er RHP",x("PARA",4)),C("Para artillery","35e RAP",x("PARA",2))],
+  note:"35e RAP is an Artillery Battery column; towed artillery can paradrop in Millennium Dawn. The armoured 1er RHP becomes the recce platoons in the regiment support slots. 3e RPIMa is template 11.",
+  sup:[S("@RC"),S("@ARTY"),S("Engineer Company"),S("Combat Service Support Battalion"),S("Communications Company"),S("Medical Company",1)]},
+ {id:"bim",name:"Brigade d'Infanterie de Montagne",eg:"27e Brigade d'Infanterie de Montagne. Chasseurs alpins for the Alps.",
+  cols:[C("Chasseurs alpins","7e BCA",x("LI",4),AT),C("Chasseurs alpins","13e BCA",x("LI",4),AT),C("Chasseurs alpins","27e BCA",x("LI",4),AT),C("Mountain cavalry","4e Chasseurs",x("REC",3)),C("Mountain artillery","93e RAM",x("ART",3))],
+  sup:base()},
+ {id:"bm",name:"Brigade Mécanisée",eg:"1re and 3e Brigade Mécanisée. Older AMX-30 tanks, VAB infantry, AMX-10RC.",
+  cols:[C("Tank regiment","AMX-30B2",x("MBT",4)),C("Infantry","VAB",x("APC",4),AT),C("Infantry","VAB",x("APC",4),AT),C("Armoured cavalry","AMX-10RC",x("REC",3)),C("Artillery","AuF1",x("SPA",3))],
+  sup:base()},
+ {id:"bam",name:"Brigade Aéromobile",eg:"4e Brigade Aéromobile. Gazelle and Puma helicopters with air-assault infantry.",
+  cols:[C("Combat helicopters","1er RHC",["AH","AH","AH","AAI"]),C("Combat helicopters","3e RHC",["AH","AH","AH","AAI"]),C("Combat helicopters","5e RHC",["AH","AH","AH","AAI"]),C("Air-assault infantry","",x("AAI",4),AT)],
+  sup:[S("@RC"),S("Combat Service Support Battalion"),S("Communications Company"),S("Maintenance Company"),S("Medical Company",1)]},
+ {id:"ba",name:"Brigade d'Artillerie",eg:"Corps artillery: MLRS, AuF1 and air defense. Attach to an army, not the front line alone.",
+  cols:[C("Rocket artillery","1er RA",x("MLRS",4)),C("Rocket artillery","12e RA",x("MLRS",4)),C("Heavy artillery","AuF1",x("SPA",4)),C("Air defense","54e RA",x("SAM",4))],
+  sup:[S("@RC"),S("Combat Service Support Battalion"),S("Communications Company"),S("Maintenance Company",1)]},
+ {id:"dom",name:"Forces de Souveraineté",eg:"Overseas garrisons (Antilles, Guyane, Réunion, Nouvelle-Calédonie, Polynésie). Cheap, for defending islands.",
+  cols:[C("Marine infantry","RIMa / RSMA",x("MOT",3)),C("Marine infantry","",x("LI",2))],
+  sup:[S("Engineer Company"),S("Combat Service Support Battalion")]},
+ {id:"fpp",name:"Forces Prépositionnées",eg:"Africa bases: Djibouti (5e RIAOM, 13e DBLE), Côte d'Ivoire, Sénégal, Gabon, Tchad.",
+  cols:[C("Combined regiment","5e RIAOM",x("MOT",4),["@AT","Armored Recce Platoon"]),C("Combined regiment","13e DBLE",x("MOT",3),["Armored Recce Platoon"]),C("Artillery","",["ART"])],
+  sup:[S("@RC"),S("Engineer Company"),S("Combat Service Support Battalion"),S("Medical Company",1)]},
+ {id:"rpima",name:"Régiment Parachutiste",eg:"3e RPIMa, or any single para regiment sent on its own.",
+  cols:[C("Para regiment","3e RPIMa",x("PARA",4),AT)],
+  sup:[S("@RC"),S("Combat Service Support Battalion"),S("Engineer Company",1)]},
+ {id:"cos",name:"Forces Spéciales",eg:"Commandement des Opérations Spéciales: 1er RPIMa and 13e RDP.",
+  cols:[C("Special forces","1er RPIMa",x("SF",3)),C("Special recon","13e RDP",x("SF",2))],
+  sup:[S("Communications Company"),S("Combat Service Support Battalion")]}
+ ]}
+];
