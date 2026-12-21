@@ -195,9 +195,9 @@ function page(n) {
   const Uused = Object.fromEntries(Object.entries(U).filter(([k]) => used.has(k)));
   const notes = [...COMMON, ...(n.notes || [])];
   const nT = n.eras.reduce((s, e) => s + e.T.filter(t => t.st !== "same").length, 0);
-  const eq = EQD.nations[n.code] || {};
+  const eq = EQD.nations[n.code] || {}, alt = (EQD.alts || {})[n.code] || {};
   const MN = {}, SL = {};
-  Object.values(eq).forEach(es => es.forEach(e => e.m.forEach(([s, m]) => { MN[m] = EQD.modname[m] || m; SL[s] = EQD.slotname[s] || slotLabel(s); })));
+  [...Object.values(eq), ...Object.values(alt)].forEach(es => es.forEach(e => e.m.forEach(([s, m]) => { MN[m] = EQD.modname[m] || m; SL[s] = EQD.slotname[s] || slotLabel(s); })));
   const search = `Build sheets of ${n.army} division templates for the Hearts of Iron IV mod Millennium Dawn, from 2000 to 2030. A year slider picks the reform era, and each template is drawn as the designer's grid: regiment columns of battalion tiles, regimental support slots and a division support list, with a tick box to mark it built. An Equipment designs tab shows, for the same year, one real tank, vehicle, helicopter, plane and ship design per type with its hull and designer modules. Also called a template guide or order of battle cheat sheet.`;
   return `<!DOCTYPE html>
 <html lang="en"><head>
@@ -293,6 +293,14 @@ h2.grp{font-size:clamp(30px,4.4vw,42px);margin-top:28px;padding-bottom:6px;borde
 .mods{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,180px),1fr));gap:6px;align-content:start}
 .md{border-radius:5px;padding:6px 9px;font-size:14px;font-weight:600;line-height:1.25;color:#fff;min-height:52px}
 .md small{display:block;font-weight:500;font-size:12px;opacity:.85;margin-bottom:2px}
+.picks{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.pick{min-height:44px;border:1px solid var(--line);background:var(--slot);color:var(--ink);border-radius:6px;padding:5px 10px;font:600 14px Barlow,sans-serif;text-align:left;cursor:pointer;display:flex;flex-direction:column;align-items:flex-start;gap:3px}
+.pick.on{border-color:var(--p);box-shadow:inset 0 0 0 2px var(--p)}
+.kd{font:600 11.5px Barlow,sans-serif;font-style:normal;padding:1px 6px;border-radius:4px;color:#fff;background:#5a5f68;letter-spacing:.02em}
+.kd.in{background:var(--p)}.kd.was{background:transparent;color:var(--mut);border:1px solid var(--line)}
+.kd.lost{background:#a0521c}.kd.cancelled{background:#8f2b2b}.kd.proto{background:#5a4580}.kd.concept{background:#5a4580}.kd.export{background:#1f6b6b}
+.kd.made{background:transparent;color:var(--mut);border:1px dashed currentColor}
+.st.kd{font-size:13px;padding:2px 8px}
 .kw{background:#8a2a2a}.ka{background:#3d4f66}.km{background:#3e5c40}.ks{background:#5a4580}.kx{background:#5a5f68}
 </style></head><body>
 <header class="band"><div class="in">
@@ -338,29 +346,49 @@ const eraIx=y=>{let k=0;ERAS.forEach((e,i)=>{if(e.from<=y)k=i});return k};
 const did=(t,k)=>k?t.id+"@"+ERAS[k].from:t.id;
 const tname=(t,i,k)=>TAG+(k?String(ERAS[k].from).slice(2):"")+" "+String(i+1).padStart(2,"0")+" "+t.name;
 const ST={new:"New",updated:"Updated",same:"Unchanged"};
-const EQ=${JSON.stringify(eq)},MN=${JSON.stringify(MN)},SL=${JSON.stringify(SL)},RL=${JSON.stringify(EQD.roles)},GROUPS=["Ground","Helicopters","Air","Carrier air","Naval"];
+const EQ=${JSON.stringify(eq)},ALT=${JSON.stringify(alt)},MN=${JSON.stringify(MN)},SL=${JSON.stringify(SL)},RL=${JSON.stringify(EQD.roles)},GROUPS=["Ground","Helicopters","Air","Carrier air","Naval"];
 const TABKEY=YKEY.replace("year","tab");
 let tab="div";try{tab=localStorage.getItem(TABKEY)||"div"}catch(e){}
 if(location.hash==="#equipment")tab="eq";
 const kind=s=>/armament|weapon|gun|battery|missile|torpedo|mount|hardpoint|ammo|bay|warhead|vls|ciws|cannon|rocket|bomb|atgm|mortar|howitzer/i.test(s)?"kw":/armor|armour|defen|protect|countermeasure/.test(s)?"ka":/engine|suspension|propulsion|power/.test(s)?"km":/radar|sensor|avionic|fire_control|sonar|cockpit|guidance/.test(s)?"ks":"kx";
 const eqAt=(es,y)=>{let e=null,i=-1;es.forEach((x,j)=>{if(x.y<=y){e=x;i=j}});return [e,i]};
+const KL={lost:"Lost competition",cancelled:"Cancelled",proto:"Prototype",concept:"Concept",export:"Export model",made:"Made up"};
+const CN={USA:"United States",SOV:"Russia",CHI:"China",ENG:"United Kingdom",FRA:"France",GER:"Germany",TUR:"Turkey",PER:"Iran",ISR:"Israel",RAJ:"India",PAK:"Pakistan",JAP:"Japan",KOR:"South Korea",POL:"Poland",ITA:"Italy",SPR:"Spain",HOL:"Netherlands",UKR:"Ukraine",SYR:"Syria",IRQ:"Iraq",SAU:"Saudi Arabia",NKO:"North Korea",TAI:"Taiwan",CZE:"Czech Republic",SWE:"Sweden",CAN:"Canada",SWI:"Switzerland",AUS:"Australia",BLR:"Belarus"};
+const sel={};
+// Every design of one type for the slider's period k: those in service then, then the others.
+function opts(code,es,k){
+ const a=ERAS[k].from,b=ERAS[k].to,live=[];let before=null;
+ es.forEach(e=>{if(e.y<=a)before=e;else if(e.y<=b&&e.n)live.push(e)});
+ return (before&&before.n?[before]:[]).concat(live).map(e=>Object.assign({},e,{k:"in"})).concat((ALT[code]||[]).filter(x=>x.p===k));
+}
 function eqSection(code,es){
- const [e,i]=eqAt(es,year);if(!e||!e.n)return "";
- const next=es[i+1],id="eq:"+e.n,lab=RL[code][0];
- const status=e.y>2000?(e.y===year?'<span class="st new">New in '+e.y+'</span>':'<span class="st">Since '+e.y+'</span>'):"";
- const src=e.src==="start"?(e.m.length?"Millennium Dawn's own design, in service at the start":"In service at the start. Millennium Dawn gives it no designer modules (a fixed model)"):e.src==="md"?"Millennium Dawn's own design (from a focus or decision)":"Suggested design: "+(e.base?"the modules of "+esc(e.base)+", ":"")+"moved to the newest hull and modules unlocked by "+Math.min(e.y,2030);
- const tiles=e.m.map(([s,m])=>'<div class="md '+kind(s.replace(/_\d*_?custom_slot|_slot.*$/,'')+' '+m)+'"><small>'+esc(SL[s]||s)+'</small>'+esc(MN[m]||m)+'</div>').join("");
+ const k=eraIx(year),list=opts(code,es,k);if(!list.length)return "";
+ const [cur,ci]=eqAt(es,year),lab=RL[code][0],key=code+"@"+k;
+ const def=list.find(x=>x.k==="in"&&cur&&cur.n&&x.n===cur.n)||list[0];
+ const e=list.find(x=>x.n===sel[key])||def,isIn=e.k==="in",id="eq:"+e.n;
+ const tag=x=>x.k!=="in"?'<i class="kd '+x.k+'">'+KL[x.k]+'</i>':cur&&x.n===cur.n?'<i class="kd in">In service</i>':'<i class="kd was">'+(x.y>year?"From "+x.y:"Until "+((es.find(z=>z.y>x.y)||{}).y||""))+'</i>';
+ const picks='<div class="picks" role="group" aria-label="Designs in this period">'+list.map(x=>'<button class="pick'+(x===e?" on":"")+'" aria-pressed="'+(x===e)+'" data-c="'+code+'" data-k="'+key+'" data-n="'+esc(x.n)+'">'+esc(x.n)+tag(x)+'</button>').join("")+'</div>';
+ let status,src;
+ if(isIn){
+  status=cur&&e.n===cur.n?(e.y>2000?(e.y===year?'<span class="st new">New in '+e.y+'</span>':'<span class="st">Since '+e.y+'</span>'):""):'<span class="st">'+(e.y>year?"From "+e.y:"Earlier in this period")+'</span>';
+  src=e.src==="start"?(e.m.length?"Millennium Dawn's own design, in service at the start":"In service at the start. Millennium Dawn gives it no designer modules (a fixed model)"):e.src==="md"?"Millennium Dawn's own design (from a focus or decision)":"Suggested design: "+(e.base?"the modules of "+esc(e.base)+", ":"")+"moved to the newest hull and modules unlocked by "+Math.min(e.y,2030);
+ }else{
+  status='<span class="st kd '+e.k+'">'+KL[e.k]+(e.k!=="made"?" · "+e.y:"")+'</span>';
+  src=esc(e.nt)+(e.k!=="made"?" Design suggested from "+(e.base?"the "+esc(e.base):"designs of the time")+", with "+(e.k==="export"?"older":"rival makers'")+" modules":"");
+ }
+ const tiles=e.m.map(([s,m])=>'<div class="md '+kind(s.replace(/_\\d*_?custom_slot|_slot.*$/,'')+' '+m)+'"><small>'+esc(SL[s]||s)+'</small>'+esc(MN[m]||m)+'</div>').join("");
  const side='<div class="sup"><h3>Hull</h3><ul><li>'+esc(e.hn||"—")+(e.hy?"<small>"+e.hy+"</small>":"")+'</li></ul>'+
-  (e.maker?'<h3 style="margin-top:12px">Built by</h3><ul><li>'+esc(e.maker)+'</li></ul>':"")+
-  (e.o&&e.o.length&&e.src==="start"?'<h3 style="margin-top:12px">Also in service</h3><ul>'+e.o.map(o=>'<li class="o">'+esc(o[0])+'<small>'+o[1]+'</small></li>').join("")+'</ul>':"")+'</div>';
- return '<section class="t" id="eq-'+code+'"><div class="th"><div><h2><b>'+esc(lab)+'</b>'+esc(e.n)+(e.plan?'<span class="pl">planned</span>':"")+status+'</h2><p class="eg">'+src+'.</p></div>'+
-  '<label class="ck"><input type="checkbox" data-id="'+esc(id)+'" '+(done[id]?"checked":"")+'> Built in game</label></div>'+
+  (e.maker?'<h3 style="margin-top:12px">Built by</h3><ul><li>'+esc(CN[e.maker]||e.maker)+'</li></ul>':"")+
+  (isIn&&e.o&&e.o.length&&e.src==="start"?'<h3 style="margin-top:12px">Also in service</h3><ul>'+e.o.map(o=>'<li class="o">'+esc(o[0])+'<small>'+o[1]+'</small></li>').join("")+'</ul>':"")+'</div>';
+ const next=cur&&cur.n?es[ci+1]:null;
+ return '<section class="t" id="eq-'+code+'"><div class="th"><div><h2><b>'+esc(lab)+'</b>'+esc(e.n)+(e.plan?'<span class="pl">planned</span>':"")+status+'</h2><p class="eg">'+src+(/[.!?]$/.test(src)?"":".")+'</p></div>'+
+  '<label class="ck"><input type="checkbox" data-id="'+esc(id)+'" '+(done[id]?"checked":"")+'> Built in game</label></div>'+picks+
   '<div class="name">Design name <code>'+esc(e.n)+'</code><button class="copy" data-n="'+esc(e.n)+'">Copy</button></div>'+
   '<div class="d">'+side+'<div class="mods">'+(tiles||'<p class="eg">No designer modules: pick this model in the production menu.</p>')+'</div></div>'+
-  (next?'<p class="note">'+(next.n?'Next: '+esc(next.n)+' in '+next.y+(next.plan?" (planned)":""):'Retired in '+next.y)+'.</p>':"")+'</section>';
+  (!cur||!cur.n?'<p class="note">Not in service in '+year+'.</p>':next?'<p class="note">'+(next.n?'Next in service: '+esc(next.n)+' in '+next.y+(next.plan?" (planned)":""):'Retired in '+next.y)+'.</p>':"")+'</section>';
 }
 function drawEq(){
- const parts=GROUPS.map(g=>{const s=Object.keys(EQ).filter(c=>RL[c][1]===g).map(c=>eqSection(c,EQ[c])).join("");return s?'<h2 class="grp" id="g-'+g.replace(/ /g,"")+'">'+g+'</h2>'+s:""});
+ const parts=GROUPS.map(g=>{const s=Object.keys(RL).filter(c=>RL[c][1]===g&&(EQ[c]||ALT[c])).map(c=>eqSection(c,EQ[c]||[])).join("");return s?'<h2 class="grp" id="g-'+g.replace(/ /g,"")+'">'+g+'</h2>'+s:""});
  $("key").innerHTML='<span><i class="kw"></i>Weapons</span><span><i class="ka"></i>Armour and defence</span><span><i class="km"></i>Engine and mobility</span><span><i class="ks"></i>Sensors and electronics</span><span><i class="kx"></i>Other</span>';
  $("list").innerHTML=parts.join("")||'<p class="eg">No designs for this year.</p>';
  $("nav").innerHTML=GROUPS.filter(g=>$("g-"+g.replace(/ /g,""))).map(g=>'<a href="#g-'+g.replace(/ /g,"")+'">'+g+'</a>').join("");
@@ -407,6 +435,7 @@ function draw(){
 const setY=y=>{const old=eraIx(year);year=Math.max(2000,Math.min(${LAST},y));save();if(eraIx(year)!==old||tab==="eq")draw();else{$("yv").textContent=year;$("yr").value=year;$("es").textContent=ERAS[old].from+"–"+ERAS[old].to+". "+ERAS[old].sum}};
 document.querySelectorAll("#tabs button").forEach(b=>b.setAttribute("aria-selected",b.dataset.t===tab));$("steps").hidden=tab!=="div";
 draw();
+$("list").addEventListener("click",e=>{const b=e.target.closest(".pick");if(!b)return;sel[b.dataset.k]=b.dataset.n;const c=b.dataset.c;$("eq-"+c).outerHTML=eqSection(c,EQ[c]||[]);const p=[...$("eq-"+c).querySelectorAll(".pick")].find(x=>x.dataset.n===b.dataset.n);if(p)p.focus()});
 $("tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b)setTab(b.dataset.t)});
 $("yr").addEventListener("input",e=>setY(+e.target.value));
 $("dn").addEventListener("click",()=>setY(year-1));

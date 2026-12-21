@@ -1,0 +1,167 @@
+# Real designs a nation did NOT field: losing bids, cancelled programmes, prototypes, concepts, export models.
+# Line: YEAR CODE KIND Name [< base design] | note
+# KIND: lost, cancelled, proto, concept, export. The design shows in the slider's time period that holds YEAR.
+# Modules: Millennium Dawn's own design of that name if it has one, else the base (or the design in service then)
+# moved to the hull and modules of that year, with some modules swapped for a rival maker's.
+
+[USA]
+2000 ASF lost YF-23 Black Widow II | Lost the Advanced Tactical Fighter competition to the YF-22 (F-22) in 1991.
+2001 LMR lost Boeing X-32 | Lost the Joint Strike Fighter competition to Lockheed Martin's X-35 (F-35) in 2001.
+2002 SPG cancelled XM2001 Crusader | 155 mm self-propelled howitzer, cancelled in 2002.
+2004 AH cancelled RAH-66 Comanche | Stealth scout and attack helicopter, cancelled in 2004.
+2000 LT cancelled M8 Armored Gun System | Air-droppable light tank for the 82nd Airborne, cancelled in 1996.
+2009 MBT cancelled XM1202 Mounted Combat System | Future Combat Systems tank, cancelled with the rest of the FCS vehicles in 2009.
+2009 SPG cancelled XM1203 NLOS-C | Future Combat Systems 155 mm howitzer, cancelled in 2009.
+2011 IFV cancelled Expeditionary Fighting Vehicle | High-speed amphibious IFV for the Marines, cancelled in 2011.
+2014 IFV cancelled Ground Combat Vehicle | Bradley replacement with BAE and General Dynamics designs, cancelled in 2014.
+2008 AH cancelled Bell ARH-70 Arapaho | Armed scout helicopter to replace the Kiowa, cancelled in 2008.
+2015 APC lost Lockheed Martin JLTV | Lost the Joint Light Tactical Vehicle contract to Oshkosh in 2015.
+2017 LCAS proto Textron AT-6 Wolverine | Flown in the Air Force OA-X light attack experiment in 2017.
+2017 LCAS proto Textron Scorpion | Light jet flown in the OA-X experiment in 2017.
+2013 CVUAV proto Northrop Grumman X-47B | Stealth carrier drone demonstrator, first carrier launch in 2013.
+2018 CVUAV lost General Atomics Sea Avenger | Lost the MQ-25 Stingray carrier drone competition to Boeing in 2018.
+2015 BMB lost Boeing/Lockheed Martin LRS-B | Lost the Long Range Strike Bomber contract to Northrop Grumman's B-21 in 2015.
+2010 CG cancelled CG(X) | Next-generation cruiser, cancelled in 2010.
+2020 FF lost Austal FFG(X) | Independence-class-based bid that lost the FFG(X) frigate competition to Fincantieri in 2020.
+2020 FF lost Bath Iron Works FFG(X) | Navantia F100-based bid that lost the FFG(X) competition in 2020.
+2020 AH cancelled Bell 360 Invictus | Future Attack Reconnaissance Aircraft prototype; FARA was cancelled in 2024.
+2020 AH cancelled Sikorsky Raider X | FARA prototype; the programme was cancelled in 2024.
+2021 SPG cancelled XM1299 ERCA | Extended Range Cannon Artillery with a 58-calibre gun, ended in 2024.
+2022 TH lost Sikorsky-Boeing SB-1 Defiant | Lost the Future Long-Range Assault Aircraft competition to Bell's V-280 in 2022.
+2022 LT lost BAE Systems MPF | Lost the Mobile Protected Firepower competition to General Dynamics in 2022.
+2022 MBT proto AbramsX | General Dynamics technology demonstrator with an unmanned turret, 2022.
+2023 IFV lost BAE Systems OMFV | Not chosen for the next phase of the Bradley replacement (XM30) in 2023.
+2025 MBT proto M1E3 Abrams | Lighter Abrams announced in 2023, first prototypes due around 2026.
+2025 ASF lost Lockheed Martin NGAD | Lost the Next Generation Air Dominance fighter contract to Boeing's F-47 in 2025.
+2025 SSK concept SSN(X) | Next attack submarine, planned for the late 2030s.
+
+[SOV]
+2000 MBT cancelled Object 195 (T-95) | Tank with a 152 mm gun in an unmanned turret, cancelled in 2010.
+2000 MBT proto Object 640 Black Eagle | Omsk tank shown in 1997, never produced.
+2000 ASF proto Su-47 Berkut | Forward-swept-wing demonstrator, first flew in 1997.
+2000 ASF cancelled MiG 1.44 | Mikoyan's fifth-generation demonstrator, flew once in 2000.
+2005 SSK proto Lada Class | Project 677: the lead boat, launched in 2004, failed its trials.
+2007 LMR proto MiG-35 | MiG-29 development shown in 2007; lost India's MMRCA competition.
+2010 ASF proto Sukhoi T-50 (PAK FA) | Prototype of the Su-57, first flew in 2010.
+2011 MBT proto T-90AM | Upgrade prototype shown in 2011, later the basis for the T-90M.
+2011 LHD cancelled Vladivostok (Mistral Class) | Two Mistral ships bought from France in 2011; delivery was cancelled in 2015.
+2015 IFV proto T-15 Armata | Heavy IFV on the Armata chassis, shown in 2015.
+2015 APC proto Bumerang | Amphibious 8x8 shown in 2015, not in series production.
+2015 CV concept Project 23000E Shtorm | Supercarrier concept shown in 2015.
+2017 DD concept Project 23560 Lider | Nuclear-powered destroyer, shelved around 2020.
+2021 LMR proto Su-75 Checkmate | Single-engine stealth fighter mock-up shown in 2021.
+2023 BMB proto PAK DA | Stealth flying-wing bomber in development.
+2009 TH proto Mi-38 | Medium-heavy helicopter, first flew in 2003, built in small numbers.
+
+[CHI]
+2000 MBT proto Type 98 | Pre-series batch of the Type 99, shown in 1999.
+2001 MBT export MBT-2000 | Export tank, basis of Pakistan's Al-Khalid.
+2000 SPG export PLZ-45 | Export 155 mm howitzer, bought by Kuwait and Saudi Arabia.
+2003 LMR export FC-1 Xiaolong | Export fighter developed with Pakistan (the JF-17).
+2009 UAV export Wing Loong I | MALE combat drone sold across the Middle East and Africa.
+2010 MLRS export Norinco AR3 | Export rocket launcher, 300 mm and 370 mm.
+2012 MBT export VT-4 | Export tank (MBT-3000), bought by Thailand, Nigeria and Pakistan.
+2012 MRF proto Shenyang FC-31 Gyrfalcon | Stealth fighter demonstrator, first flew in 2012; developed into the J-35.
+2016 LT export VT-5 | Export light tank based on the Type 15.
+2016 UAV export CH-5 Rainbow | Long-endurance combat drone for export.
+2024 ASF proto Chengdu J-36 | Tailless sixth-generation aircraft seen in December 2024.
+2024 ASF proto Shenyang J-XDS | Second sixth-generation demonstrator seen in December 2024.
+2025 BMB concept H-20 | Stealth bomber in development.
+2025 CV concept Type 004 | Reported nuclear-powered carrier.
+
+[ENG]
+2000 DD cancelled Horizon Frigate (CNGF) | The UK left the joint Horizon programme with France and Italy in 1999.
+2008 APC cancelled Piranha V (FRES UV) | Chosen for FRES Utility Vehicle in 2008, then the order was dropped.
+2010 LT lost CV90 Scout (FRES SV) | BAE's bid lost the FRES Scout competition to General Dynamics' ASCOD (Ajax) in 2010.
+2010 LRMP cancelled Nimrod MRA4 | Cancelled in 2010; the finished airframes were scrapped.
+2016 MBT lost Challenger 2 Black Night | BAE's life-extension demonstrator; Rheinmetall's design became the Challenger 3.
+2016 IFV cancelled Warrior CSP | Warrior upgrade with a 40 mm CTA cannon, cancelled in 2021.
+2024 TH lost Sikorsky S-70M Black Hawk | Withdrew from the New Medium Helicopter competition in 2024; Leonardo's AW149 won.
+2027 ASF concept GCAP Tempest | Sixth-generation fighter with Italy and Japan, planned for 2035.
+
+[FRA]
+2000 MRF export Mirage 2000-5 Mk 2 | Export upgrade of the Mirage 2000.
+2006 MBT proto Leclerc AZUR | Urban-combat version of the Leclerc, shown in 2006.
+2006 CV cancelled PA2 | Second carrier based on the British CVF design, abandoned in 2013.
+2012 UAV proto Dassault nEUROn | Stealth combat drone demonstrator, first flew in 2012.
+2014 CORV export Gowind 2500 | Corvette sold to Egypt, Malaysia and the UAE.
+2015 SPG export CAESAR 8x8 | Heavier CAESAR on an 8x8 truck, bought by Denmark and others.
+2020 UAV proto Eurodrone | European MALE drone with Germany, Italy and Spain, in development.
+2022 MBT proto EMBT | KNDS demonstrator: a Leclerc turret on a Leopard 2 hull, 2022.
+2025 CV concept PANG | Next nuclear carrier, planned for 2038.
+
+[GER]
+2010 MBT export Leopard 2 Revolution | Rheinmetall upgrade for the Leopard 2A4, sold to Indonesia.
+2016 IFV proto KF41 Lynx | Rheinmetall IFV, bought by Hungary and Italy but not the Bundeswehr.
+2018 AH cancelled Tiger Mk III | Germany left the Tiger upgrade in 2022 and bought the H145M.
+2019 FF lost German Naval Yards MKS 180 | Lost the MKS 180 (F126) frigate competition to Damen in 2020.
+2022 MBT proto KF51 Panther | Rheinmetall tank with a 130 mm gun, shown in 2022.
+2024 MBT proto Leopard 2 A-RC 3.0 | KNDS demonstrator with an unmanned turret, 2024.
+2025 MBT concept MGCS | French-German future tank, planned for the 2040s.
+2025 ASF concept FCAS NGF | Next Generation Fighter with France and Spain, planned for the 2040s.
+
+[TUR]
+2000 MBT lost T-84 Yatagan | Ukrainian bid for Turkey's 2000 tank tender, which was cancelled.
+2000 AH cancelled AH-1Z King Cobra | Won Turkey's 2000 attack helicopter tender; the deal collapsed in 2004.
+2022 UAV proto Bayraktar Kizilelma | Jet-powered combat drone, first flew in 2022.
+2023 UAV proto TAI Anka-3 | Flying-wing combat drone, first flew in 2023.
+2023 LCAS proto TAI Hurjet | Jet trainer and light attack aircraft, first flew in 2023.
+
+[PER]
+2000 MBT proto Zulfiqar | Iranian tank of the 1990s, built in small numbers.
+2007 LMR proto Saeqeh | F-5-based fighter, built in small numbers.
+2013 ASF proto Qaher-313 | Stealth fighter mock-up shown in 2013.
+2018 LMR proto Kowsar | F-5-based light fighter unveiled in 2018.
+2023 UAV proto Mohajer-10 | Long-range drone unveiled in 2023.
+
+[ISR]
+2000 LMR cancelled IAI Lavi | Israeli fighter cancelled in 1987.
+2019 IFV proto Carmel | Future armoured vehicle demonstrators shown in 2019.
+
+[RAJ]
+2011 MRF lost Eurofighter Typhoon (MMRCA) | Shortlisted with the Rafale in India's MMRCA competition, lost in 2012.
+2011 LMR lost F-16IN Super Viper | Eliminated from the MMRCA competition in 2011.
+2011 LMR lost Saab Gripen IN | Eliminated from the MMRCA competition in 2011.
+2011 CVMR lost F/A-18E/F Super Hornet (MMRCA) | Eliminated from the MMRCA competition in 2011.
+2021 MBT proto Arjun Mk 1A | Improved Arjun; 118 ordered in 2021, deliveries slipping.
+2025 ASF concept HAL AMCA | Fifth-generation fighter in development.
+
+[PAK]
+2018 AH cancelled T129 ATAK | 30 ordered from Turkey in 2018; the deal collapsed over US engine licences.
+
+[JAP]
+2016 ASF proto Mitsubishi X-2 Shinshin | Stealth technology demonstrator, first flew in 2016.
+2016 SSK lost Soryu Class (SEA 1000) | Japan's bid lost Australia's submarine competition to France in 2016.
+2025 ASF concept GCAP | Sixth-generation fighter with the UK and Italy, planned for 2035.
+
+[KOR]
+2002 MRF lost Dassault Rafale (F-X) | Lost South Korea's F-X competition to the F-15K in 2002.
+2002 ASF lost Su-35 (F-X) | Russia's bid in the 2002 F-X competition.
+2013 MRF lost F-15SE Silent Eagle | Rejected in 2013; the F-35A was chosen instead.
+2022 MBT export K2PL | Polish version of the K2, ordered in 2022.
+
+[POL]
+2003 LMR lost Saab JAS 39 Gripen | Lost Poland's 2003 fighter contest to the F-16C/D Block 52+.
+2003 MRF lost Mirage 2000-5 Mk 2 (Poland) | Lost Poland's 2003 fighter contest.
+2007 MBT export PT-91M Pendekar | Export PT-91 built for Malaysia.
+2013 LT proto PL-01 | Stealthy light tank concept shown in 2013.
+2016 MBT proto PT-16 | T-72 upgrade demonstrator shown in 2016.
+
+[ITA]
+2024 MBT proto KF51 Panther (A2CS) | Chosen in 2024 as the base of Italy's next tank, with Leonardo.
+
+[UKR]
+2000 MBT proto T-84-120 Yatagan | NATO 120 mm version built for Turkey's tank tender.
+2011 MBT export T-84 Oplot-T | Export Oplot, 49 built for Thailand.
+2014 IFV proto BMPV-64 | Heavy IFV converted from the T-64.
+2018 SPG proto 2S22 Bohdana | Wheeled 155 mm howitzer, first shown in 2018.
+
+[SAU]
+2011 MBT cancelled Leopard 2A7+ (Saudi) | 200-plus tanks sought in 2011; German approval never came.
+
+[NKO]
+2010 MBT proto Songun-915 | Tank seen at the 2010 parade.
+2020 MBT proto Chonma-20 | New tank shown in 2020.
+
+[TAI]
+2020 LCAS proto AIDC T-5 Brave Eagle | Jet trainer with a light attack role, first flew in 2020.

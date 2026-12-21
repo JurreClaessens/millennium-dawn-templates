@@ -1,0 +1,498 @@
+{
+ "us": [
+  [
+   2000,
+   2004,
+   "Army of Excellence and Force XXI"
+  ],
+  [
+   2005,
+   2013,
+   "Modular Army"
+  ],
+  [
+   2014,
+   2019,
+   "BCT 2020 reorganisation"
+  ],
+  [
+   2020,
+   2024,
+   "Force Design 2030 and Multi-Domain"
+  ],
+  [
+   2025,
+   2030,
+   "Army Transformation Initiative"
+  ]
+ ],
+ "ru": [
+  [
+   2000,
+   2008,
+   "Post-Soviet regiments"
+  ],
+  [
+   2009,
+   2015,
+   "New Look reform"
+  ],
+  [
+   2016,
+   2022,
+   "Divisions and battalion tactical groups"
+  ],
+  [
+   2023,
+   2030,
+   "Wartime expansion"
+  ]
+ ],
+ "cn": [
+  [
+   2000,
+   2007,
+   "Motorized group armies"
+  ],
+  [
+   2008,
+   2016,
+   "Mechanisation drive"
+  ],
+  [
+   2017,
+   2024,
+   "Combined-arms brigades"
+  ],
+  [
+   2025,
+   2030,
+   "New-generation forces"
+  ]
+ ],
+ "uk": [
+  [
+   2000,
+   2005,
+   "Strategic Defence Review army"
+  ],
+  [
+   2006,
+   2012,
+   "Iraq and Afghanistan"
+  ],
+  [
+   2013,
+   2020,
+   "Army 2020"
+  ],
+  [
+   2021,
+   2026,
+   "Future Soldier"
+  ],
+  [
+   2027,
+   2030,
+   "Challenger 3 and Boxer"
+  ]
+ ],
+ "fr": [
+  [
+   2000,
+   2007,
+   "Professional army"
+  ],
+  [
+   2008,
+   2015,
+   "VBCI, CAESAR and Tigre"
+  ],
+  [
+   2016,
+   2023,
+   "Au Contact"
+  ],
+  [
+   2024,
+   2030,
+   "Scorpion"
+  ]
+ ],
+ "de": [
+  [
+   2000,
+   2007,
+   "Cold War brigade army"
+  ],
+  [
+   2008,
+   2012,
+   "Transformation"
+  ],
+  [
+   2013,
+   2024,
+   "Heer 2011 reform"
+  ],
+  [
+   2025,
+   2030,
+   "Zeitenwende"
+  ]
+ ],
+ "tr": [
+  [
+   2000,
+   2009,
+   "Cold War NATO flank"
+  ],
+  [
+   2010,
+   2017,
+   "Domestic industry"
+  ],
+  [
+   2018,
+   2025,
+   "Cross-border operations"
+  ],
+  [
+   2026,
+   2030,
+   "Altay and the new army"
+  ]
+ ],
+ "ir": [
+  [
+   2000,
+   2007,
+   "Post-war army"
+  ],
+  [
+   2008,
+   2015,
+   "Mosaic defense"
+  ],
+  [
+   2016,
+   2030,
+   "Syria and new kit"
+  ]
+ ],
+ "il": [
+  [
+   2000,
+   2005,
+   "Second Intifada"
+  ],
+  [
+   2006,
+   2019,
+   "After the Lebanon War"
+  ],
+  [
+   2020,
+   2022,
+   "Momentum plan"
+  ],
+  [
+   2023,
+   2030,
+   "Swords of Iron"
+  ]
+ ],
+ "in": [
+  [
+   2000,
+   2009,
+   "After Kargil"
+  ],
+  [
+   2010,
+   2018,
+   "Cold Start and the mountains"
+  ],
+  [
+   2019,
+   2024,
+   "Integrated Battle Groups"
+  ],
+  [
+   2025,
+   2030,
+   "Rudra and Bhairav"
+  ]
+ ],
+ "pk": [
+  [
+   2000,
+   2007,
+   "After Kargil"
+  ],
+  [
+   2008,
+   2017,
+   "War on the western border"
+  ],
+  [
+   2018,
+   2024,
+   "Modernisation"
+  ],
+  [
+   2025,
+   2030,
+   "Army Rocket Force"
+  ]
+ ],
+ "jp": [
+  [
+   2000,
+   2005,
+   "Northern defense"
+  ],
+  [
+   2006,
+   2017,
+   "Central Readiness Force"
+  ],
+  [
+   2018,
+   2026,
+   "Southwest islands"
+  ],
+  [
+   2027,
+   2030,
+   "Defense buildup"
+  ]
+ ],
+ "kr": [
+  [
+   2000,
+   2009,
+   "Sunshine era"
+  ],
+  [
+   2010,
+   2018,
+   "K9 and K21"
+  ],
+  [
+   2019,
+   2025,
+   "Defense Reform 2.0"
+  ],
+  [
+   2026,
+   2030,
+   "Army TIGER 4.0"
+  ]
+ ],
+ "pl": [
+  [
+   2000,
+   2007,
+   "New NATO member"
+  ],
+  [
+   2008,
+   2017,
+   "Professional army"
+  ],
+  [
+   2018,
+   2022,
+   "Territorial Defence and new divisions"
+  ],
+  [
+   2023,
+   2030,
+   "Europe's largest land army"
+  ]
+ ],
+ "it": [
+  [
+   2000,
+   2009,
+   "Professional transition"
+  ],
+  [
+   2010,
+   2024,
+   "Freccia and Lince"
+  ],
+  [
+   2025,
+   2030,
+   "Centauro II and new armour"
+  ]
+ ],
+ "es": [
+  [
+   2000,
+   2007,
+   "Professional army"
+  ],
+  [
+   2008,
+   2015,
+   "Leopardo and Pizarro"
+  ],
+  [
+   2016,
+   2024,
+   "Multipurpose brigades"
+  ],
+  [
+   2025,
+   2030,
+   "Dragón"
+  ]
+ ],
+ "nl": [
+  [
+   2000,
+   2010,
+   "Mechanised brigades"
+  ],
+  [
+   2011,
+   2015,
+   "No more tanks"
+  ],
+  [
+   2016,
+   2024,
+   "German integration"
+  ],
+  [
+   2025,
+   2030,
+   "Tanks return"
+  ]
+ ],
+ "ua": [
+  [
+   2000,
+   2013,
+   "Post-Soviet cuts"
+  ],
+  [
+   2014,
+   2021,
+   "War in Donbas"
+  ],
+  [
+   2022,
+   2024,
+   "Full-scale war"
+  ],
+  [
+   2025,
+   2030,
+   "Army corps"
+  ]
+ ],
+ "sy": [
+  [
+   2000,
+   2004,
+   "Hafez to Bashar"
+  ],
+  [
+   2005,
+   2011,
+   "Out of Lebanon"
+  ],
+  [
+   2012,
+   2015,
+   "Civil war"
+  ],
+  [
+   2016,
+   2024,
+   "Russian intervention"
+  ],
+  [
+   2025,
+   2030,
+   "New Syrian Army"
+  ]
+ ],
+ "iq": [
+  [
+   2000,
+   2004,
+   "Saddam's Iraq"
+  ],
+  [
+   2005,
+   2013,
+   "New Iraqi Army"
+  ],
+  [
+   2014,
+   2019,
+   "War against ISIS"
+  ],
+  [
+   2020,
+   2030,
+   "Rebuilt army"
+  ]
+ ],
+ "sa": [
+  [
+   2000,
+   2014,
+   "Gulf War army"
+  ],
+  [
+   2015,
+   2024,
+   "Yemen war"
+  ],
+  [
+   2025,
+   2030,
+   "Vision 2030"
+  ]
+ ],
+ "kp": [
+  [
+   2000,
+   2009,
+   "After the famine"
+  ],
+  [
+   2010,
+   2019,
+   "Pokpung-ho and long-range rockets"
+  ],
+  [
+   2020,
+   2030,
+   "New tactical weapons"
+  ]
+ ],
+ "tw": [
+  [
+   2000,
+   2011,
+   "Coastal defense"
+  ],
+  [
+   2012,
+   2023,
+   "Clouded Leopard and Apache"
+  ],
+  [
+   2024,
+   2030,
+   "Porcupine strategy"
+  ]
+ ]
+}
