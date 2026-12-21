@@ -17,7 +17,9 @@ Live site: GitHub Pages, served from `docs/`.
 - `build-pages.js` – copies everything into `docs/` for GitHub Pages.
 
 ```
+python -I tools/build_equipment.py
 node gen.js
+node hub.js
 node build-pages.js
 ```
 
