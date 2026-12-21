@@ -16,7 +16,8 @@ const CODES = {
   MPM:["Military_Police_Bat","#45505f"], MPF:["Military_Police_Foot_Bat","#56606d"]
 };
 const U = Object.fromEntries(Object.entries(CODES).map(([k, [id, c]]) => [k, [MD[id].name, c, MD[id].group, id]]));
-const byName = {}; for (const [id, u] of Object.entries(MD)) byName[u.name] = { id, ...u };
+// Names can repeat (NCE calls both H_Engi_Comp and H_Engi_Bat "Heavy Engineer Battalion"): support units win.
+const byName = {}; for (const [id, u] of Object.entries(MD)) if (!byName[u.name] || u.kind !== "bat") byName[u.name] = { id, ...u };
 const LAST = 2030;
 const esc = s => String(s).replace(/[&<>"']/g, c => "&#" + c.charCodeAt(0) + ";");
 const grp = c => U[c[2][0]][2];
@@ -24,17 +25,17 @@ const grp = c => U[c[2][0]][2];
 // Regiment support tokens, chosen by the column's battalion group.
 function token(tok, c) {
   const g = grp(c), b = c[2];
-  if (tok === "@AT") return { infantry:1, militia:1, airborne_infantry:1, marine_infantry:1, special_forces:1 }[g] ? "Infantry Anti-Tank Platoon" : { mobile:1, armor:1 }[g] ? "Mounted Anti-Tank Battery" : null;
-  if (tok === "@RC") return g === "militia" ? "Militia Recce Platoon" : g === "mobile" ? "Motorized Recce Platoon" : g === "airmobile" ? "Attack Helicopter Flight"
-    : g === "armor" ? (b.includes("MBT") ? "Armored Recce Platoon" : b.includes("IFV") ? "Heavy Mechanized Recce Platoon" : "Mechanized Recce Platoon") : "Infantry Recce Platoon";
-  if (tok === "@AA") return { infantry:1, militia:1, special_forces:1 }[g] ? "Anti-Air Battery" : "SP Anti-Air Platoon";
-  if (tok === "@FPV") return "FPV Drone Platoon";
-  if (tok === "@ARTY") return { infantry:1, militia:1, airborne_infantry:1, marine_infantry:1 }[g] ? "Artillery Platoon" : "SP Artillery Platoon";
+  if (tok === "@AT") return { infantry:1, militia:1, airborne_infantry:1, marine_infantry:1, special_forces:1 }[g] ? "Infantry Anti-Tank Company" : { mobile:1, armor:1 }[g] ? "Vehicle Anti-Tank Company" : null;
+  if (tok === "@RC") return g === "militia" ? "Militia Recce Company" : g === "mobile" ? "Motorized Recce Company" : g === "airmobile" ? "Attack Helicopter Company"
+    : g === "armor" ? (b.includes("MBT") ? "Armored Recce Company" : b.includes("IFV") ? "Heavy Mechanized Recce Company" : "Mechanized Recce Company") : "Infantry Recce Company";
+  if (tok === "@AA") return { infantry:1, militia:1, special_forces:1 }[g] ? "Anti-Aircraft Company" : "Self-Propelled Air Defence Battery";
+  if (tok === "@FPV") return "FPV Drone Company";
+  if (tok === "@ARTY") return { infantry:1, militia:1, airborne_infantry:1, marine_infantry:1 }[g] ? "Artillery Battery" : "Self-Propelled Artillery Battery";
   return tok;
 }
 const fits = (name, c) => { const u = byName[name]; return u && u.kind === "reg" && (!u.abg.length || u.abg.includes(grp(c))); };
 const free = (c, i) => !c[3][i] && (i === 0 ? c[2].length >= 2 : c[2].length >= 4);
-const RECCE = /Recce Platoon|Attack Helicopter Flight/;
+const RECCE = /Recce Company|Attack Helicopter Company/;
 // Put a token from the division support list into the first column that can take it.
 const DROPS = [];
 function place(cols, tok, order, w) {
@@ -63,7 +64,7 @@ function convert(n, era, t) {
     else sup.push({ ...s });
   }
   const groups = new Set(cols.map(grp));
-  if (era.from >= 2014 && (groups.has("armor") || groups.has("mobile")) && !sup.some(s => s.n === "Unmanned Recce Platoon")) sup.push({ n: "Unmanned Recce Platoon", o: 1 });
+  if (era.from >= 2014 && (groups.has("armor") || groups.has("mobile")) && !sup.some(s => s.n === "Unmanned Recce Company")) sup.push({ n: "Unmanned Recce Company", o: 1 });
   if (FPV[n.code] && era.from >= FPV[n.code]) place(cols, "@FPV", combat, `${n.code} ${era.from} ${t.name}`);
   // keep only division support the template's battalions allow
   const okSup = sup.filter(s => { const u = byName[s.n]; return !u || !u.abg.length || u.abg.some(g => groups.has(g)); });
@@ -156,11 +157,11 @@ const COMMON = [
   "Pick a year with the slider. Armies only change their templates at big reforms, so each year shows the set that was in use then. Eras marked <em>planned</em> are announced reforms that had not finished at the time of writing.",
   "When your game reaches a new era, make its templates first, move divisions onto them, then delete the old ones (the three steps at the top).",
   "Dashed slots marked <em>optional</em> cost army experience. Leave them out first if you run short, and add them later.",
-  "Unit names are Millennium Dawn's own, read from the installed mod files. Medical Company, Armored Maintenance Company and the Division HQ Companies come from Millennium Dawn New Companies Expanded; without that mod, leave them out.",
-  "Millennium Dawn has no recon battalion. Recce, anti-tank, air-defence and drone units are platoons in the regiment support slots, and each one only fits columns of certain types, so the slot it is shown in matters.",
+  "Unit names are the ones your game shows, read from the installed mod files. Millennium Dawn New Companies Expanded renames many Millennium Dawn units (Tank Company becomes Tank Battalion, recce platoons become recce companies) and adds Medical Company, Armored Maintenance Company and the Division HQ Companies. Without that mod, the names differ and those companies are missing.",
+  "Millennium Dawn has no recon battalion. Recce, anti-tank, air-defence and drone units are companies in the regiment support slots, and each one only fits columns of certain types, so the slot it is shown in matters.",
   "Battalions in one column must be the same type: tanks, IFVs and APCs can share a column, but tanks and artillery cannot. Every template here keeps to that.",
-  "Some units need research before they appear in the designer (for example Combat Service Support Battalion, SP Anti-Air Platoon, Mechanized Recce Platoon). Until then, leave that slot empty.",
-  "From 2014, templates with armored or motorized battalions carry an optional Unmanned Recce Platoon. Ukraine from 2022 and Russia from 2023 also use FPV Drone Platoons.",
+  "Some units need research before they appear in the designer (for example Combat Service Support Battalion, Self-Propelled Air Defence Battery, Mechanized Recce Company). Until then, leave that slot empty.",
+  "From 2014, templates with armored or motorized battalions carry an optional Unmanned Recce Company. Ukraine from 2022 and Russia from 2023 also use FPV Drone Companies.",
   "Outer Limits limits: 5 columns of 5 battalions; 2 regiment support slots per column (the first needs 2 battalions in that column, the second needs 4); up to 16 division support slots. The Army HQ designer takes 3 columns and 10 support slots.",
   "Army HQ: Outer Limits ships its own copies of nine HQ units (HQ Support, Engineer, Reconnaissance, Logistics, Maintenance, Naval and Air Liaison, Special Operations and Infantry Security) made for the base game, and your error log shows their equipment does not exist in Millennium Dawn. If one of those shows no equipment or will not deploy, swap it for another HQ company."
 ];

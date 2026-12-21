@@ -46,7 +46,7 @@ iq:[
   {id:"pol",name:"Federal Police Division",eg:"Paramilitary federal police for city security.",
    cols:[C("Police battalion","",x("MPM",4),RC),C("Police battalion","",x("MPM",3))],sup:garrison()},
   {id:"pesh",name:"Peshmerga Brigade",eg:"Kurdistan Regional Government forces in the north.",
-   cols:[C("Peshmerga battalion","T-55",x("MTN",4),["@AT","Tank Platoon"]),C("Peshmerga battalion","Guns",x("MTN",4),["Artillery Platoon","Mortar Battery"])],sup:light()}]},
+   cols:[C("Peshmerga battalion","T-55",x("MTN",4),["@AT","Tank Company"]),C("Peshmerga battalion","Guns",x("MTN",4),["Artillery Battery","Mortar Company"])],sup:light()}]},
  {from:2014,label:"War against ISIS",sum:"Mosul falls in June 2014. The army is rebuilt with M1A1, T-90S and Abrams training; the Popular Mobilization Forces (PMF) form; Mosul is retaken in 2017.",T:[
   {id:"ia",name:"Iraqi Army Infantry Brigade",eg:"Rebuilt brigades with MRAPs and Humvees.",
    cols:[C("Infantry battalion","MRAP / HMMWV",x("MOT",4),AT),C("Infantry battalion","MRAP / HMMWV",x("MOT",4),AT),C("Infantry battalion","",x("MOT",4),AT),C("Artillery","M198 / D-30",x("ART",3))],sup:light()},
@@ -54,7 +54,7 @@ iq:[
    cols:[C("Tank battalion","M1A1M",x("MBT",3),RC),C("Tank battalion","T-90S",x("MBT",3),RC),C("Mechanized battalion","BMP-1 / M113",x("IFV",3),AT),C("Artillery","M109A5",x("SPA",3))],sup:base()},
   "cts","pol",
   {id:"pmf",name:"Popular Mobilization Brigade",eg:"PMF brigades (Badr, Kataib Hezbollah, Asa'ib Ahl al-Haq and others).",
-   cols:[C("PMF battalion","",x("MIL",4),AT),C("PMF battalion","",x("MIL",4),["Artillery Platoon"]),C("PMF battalion","Technicals",x("MMIL",4),RC),C("Rockets","",x("MLRS",2))],sup:light()},
+   cols:[C("PMF battalion","",x("MIL",4),AT),C("PMF battalion","",x("MIL",4),["Artillery Battery"]),C("PMF battalion","Technicals",x("MMIL",4),RC),C("Rockets","",x("MLRS",2))],sup:light()},
   "pesh"]},
  {from:2020,label:"Rebuilt army",sum:"After ISIS: a smaller but better army, the PMF made a permanent state force, and US combat troops leave in 2021.",T:[
   "ia","mech","cts","pol","pmf",

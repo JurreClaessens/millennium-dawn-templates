@@ -33,7 +33,7 @@ module.exports = [
 
 {code:"it",tag:"IT",army:"Italian Army",title:"Italian Army 2000 templates",h1:"Italy 2000: division templates",p:"#008c45",a:"#cd212a",
  notes:["The Esercito was moving from conscripts to professionals around 2000. One template here is one brigade of regiments, each the size of a battalion.",
-  "Centauro wheeled tank destroyers are Light Tank Companies here. Swap to Tank Company if you prefer to treat them as tanks."],
+  "Centauro wheeled tank destroyers are Light Tank Companies here. Swap to Tank Battalion if you prefer to treat them as tanks."],
  T:[
  {id:"cor",name:"Brigata Corazzata",eg:"Ariete Armoured Brigade (Pordenone). C1 Ariete arriving, Leopard 1A5, VCC-1, M109L.",
   cols:[C("Tank regiment","32° Carri",x("MBT",4),RC),C("Tank regiment","132° Carri",x("MBT",4),RC),C("Bersaglieri","11° Bersaglieri",x("APC",4),AT),C("Artillery regiment","132° Artiglieria",x("SPA",3),[])],

@@ -14,6 +14,8 @@ const URL = {
   nl:"3YHGQ5pg3DBRAf1uyMpnVb", ua:"W8U1UStf6BHk7eASgk3T3b", sy:"5U86MCkBivVXtg5seBKRzP", iq:"YLkyecu8EaWRLVteES777m",
   sa:"RoUQcyVUACo2vesYoEJrqR", kp:"UBgodQUKwthnxVpQ6uaifb", tw:"6rMj8KwwdhMaXpYbm67orS"
 };
+// The equipment page: next to the hub on GitHub Pages, its own artifact otherwise.
+const EQUIP = PAGES ? "equipment.html" : "https://claude.ai/artifact/KgGC5fZX2sSmP1D6WDwt4k";
 const NAME = {us:"United States",ru:"Russia",cn:"China",uk:"United Kingdom",de:"Germany",fr:"France",tr:"Turkey",ir:"Iran",il:"Israel",
   in:"India",pk:"Pakistan",jp:"Japan",kr:"South Korea",pl:"Poland",it:"Italy",es:"Spain",nl:"Netherlands",ua:"Ukraine",
   sy:"Syria",iq:"Iraq",sa:"Saudi Arabia",kp:"North Korea",tw:"Taiwan"};
@@ -50,6 +52,9 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system
 h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;margin:0}
 header{background:var(--hd);color:#fff;border-bottom:8px solid var(--ac)}
 header h1{font-size:clamp(36px,6vw,52px)}
+.tabs{display:flex;gap:6px;margin-bottom:22px;flex-wrap:wrap}
+.tabs a{color:#fff;text-decoration:none;font-weight:600;padding:8px 16px;border-radius:99px;border:1px solid #ffffff55;min-height:40px;display:flex;align-items:center}
+.tabs a[aria-current=page]{background:var(--ac);border-color:var(--ac);color:#1b1b1b}
 header p{max-width:66ch;margin:12px 0 0;color:#ffffffdd}
 .stats{display:flex;flex-wrap:wrap;gap:12px 36px;margin-top:22px}
 .stats b{display:block;font:700 clamp(34px,5vw,46px)/1 "Barlow Condensed",sans-serif;color:var(--ac)}
@@ -83,6 +88,7 @@ footer li{margin-bottom:6px}
 @media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
 </style></head><body>
 <header class="band"><div class="in">
+<div class="tabs" role="navigation" aria-label="Site"><a href="${PAGES ? "./" : "#"}" aria-current="page">Division templates</a><a href="${EQUIP}">Equipment types</a></div>
 <h1>Millennium Dawn 2000–2030: division templates by nation</h1>
 <p>Build sheets for the Recruit &amp; Deploy designer in Millennium Dawn with Outer Limits, from the January 2000 start to 2030. Pick a nation, then pick a year on its page to see the templates in use then.</p>
 <div class="stats"><div><b>${nCount}</b><span>nations</span></div><div><b>${total}</b><span>templates</span></div><div><b>${nations.flatMap(g => g[1]).reduce((s, n) => s + n.eras.length, 0)}</b><span>reform eras</span></div></div>
@@ -105,6 +111,7 @@ ${ns.map(n => `<a class="card" href="${n.url}" data-k="${(n.name + " " + n.army 
 <li>Eras after 2025 are mostly announced plans. They are marked <em>planned</em> on each page.</li>
 <li>Unit names and slot rules are read from the Millennium Dawn, Outer Limits and New Companies Expanded files, so every unit sits in a slot the designer accepts.</li>
 <li>Each nation page also has an Army HQ template for the Outer Limits HQ designer.</li>
+<li>The <a href="${EQUIP}" style="color:#fff">Equipment types</a> tab lists every ground, air, naval and missile type in the playset, with the hulls available in each year.</li>
 </ul>
 </div></footer>
 <script>

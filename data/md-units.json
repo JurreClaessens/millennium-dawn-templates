@@ -9,7 +9,7 @@
   "tech": true
  },
  "helicopter_combat_service_support": {
-  "name": "Helicopter Combat Service Support Squadron",
+  "name": "Helicopter Combat Service Support Battalion",
   "group": "support",
   "kind": "div",
   "abg": [],
@@ -36,7 +36,7 @@
   "tech": true
  },
  "L_Engi_Comp": {
-  "name": "Engineer Company",
+  "name": "Engineer Battalion",
   "group": "support",
   "kind": "div",
   "abg": [],
@@ -45,7 +45,7 @@
   "tech": false
  },
  "H_Engi_Comp": {
-  "name": "Heavy Engineer Company",
+  "name": "Heavy Engineer Battalion",
   "group": "support",
   "kind": "div",
   "abg": [],
@@ -63,7 +63,7 @@
   "tech": false
  },
  "military_police_attachment": {
-  "name": "Military Police Detachment",
+  "name": "Military Police",
   "group": "support",
   "kind": "div",
   "abg": [],
@@ -72,7 +72,7 @@
   "tech": false
  },
  "pathfinder_company": {
-  "name": "Pathfinder Platoon",
+  "name": "Pathfinder Company",
   "group": "support",
   "kind": "div",
   "abg": [
@@ -84,7 +84,7 @@
   "tech": true
  },
  "L_Ranger_Recce_Comp": {
-  "name": "Ranger Recce Platoon",
+  "name": "Ranger Recce Company",
   "group": "support",
   "kind": "div",
   "abg": [
@@ -95,7 +95,7 @@
   "tech": false
  },
  "Drone_Recce_Comp": {
-  "name": "Unmanned Recce Platoon",
+  "name": "Unmanned Recce Company",
   "group": "support",
   "kind": "div",
   "abg": [
@@ -107,7 +107,7 @@
   "tech": true
  },
  "Sniper_company": {
-  "name": "Sniper Platoon",
+  "name": "Sniper Company",
   "group": "support",
   "kind": "div",
   "abg": [
@@ -276,7 +276,7 @@
   "tech": false
  },
  "Militia_Bat": {
-  "name": "Militia ",
+  "name": "Militia",
   "group": "militia",
   "kind": "bat",
   "abg": [],
@@ -429,7 +429,7 @@
   "tech": false
  },
  "air_assault_arty_Bat": {
-  "name": "Airmobile Artillery Battery",
+  "name": "Airmobile Artillery",
   "group": "airmobile",
   "kind": "bat",
   "abg": [],
@@ -438,7 +438,7 @@
   "tech": true
  },
  "attack_helo_bat": {
-  "name": "Attack Helicopter Squadron",
+  "name": "Attack Helicopter Regiment",
   "group": "airmobile",
   "kind": "bat",
   "abg": [],
@@ -447,7 +447,7 @@
   "tech": true
  },
  "armor_Bat": {
-  "name": "Tank Company",
+  "name": "Tank Battalion",
   "group": "armor",
   "kind": "bat",
   "abg": [],
@@ -456,7 +456,7 @@
   "tech": true
  },
  "L_arm_Bat": {
-  "name": "Light Tank Company",
+  "name": "Light Tank Battalion",
   "group": "armor",
   "kind": "bat",
   "abg": [],
@@ -465,7 +465,7 @@
   "tech": true
  },
  "A_L_arm_Bat": {
-  "name": "Airborne Light Tank Company",
+  "name": "Airborne Light Tank Battalion",
   "group": "airborne_infantry",
   "kind": "bat",
   "abg": [],
@@ -474,7 +474,7 @@
   "tech": true
  },
  "Arty_Bat": {
-  "name": "Artillery Battery",
+  "name": "Artillery",
   "group": "combat_support",
   "kind": "bat",
   "abg": [],
@@ -483,7 +483,7 @@
   "tech": false
  },
  "SP_Arty_Bat": {
-  "name": "SP Artillery Battery",
+  "name": "Self-Propelled Artillery",
   "group": "combat_support",
   "kind": "bat",
   "abg": [],
@@ -492,7 +492,7 @@
   "tech": true
  },
  "SP_R_arty_Bat": {
-  "name": "SP Rocket Battery",
+  "name": "Self-Propelled Rocket Artillery",
   "group": "combat_support",
   "kind": "bat",
   "abg": [],
@@ -501,7 +501,7 @@
   "tech": true
  },
  "SP_AA_Bat": {
-  "name": "SP Anti-Air Battery",
+  "name": "Self-Propelled Air Defence",
   "group": "combat_support",
   "kind": "bat",
   "abg": [],
@@ -618,7 +618,7 @@
   "tech": true
  },
  "Arty_Battery": {
-  "name": "Artillery Platoon",
+  "name": "Artillery Battery",
   "group": "support",
   "kind": "reg",
   "abg": [
@@ -632,7 +632,7 @@
   "tech": false
  },
  "SP_R_arty_battery": {
-  "name": "SP Rocket Platoon",
+  "name": "Self-Propelled Rocket Artillery Battery",
   "group": "support",
   "kind": "reg",
   "abg": [
@@ -645,7 +645,7 @@
   "tech": true
  },
  "SP_arty_battery": {
-  "name": "SP Artillery Platoon",
+  "name": "Self-Propelled Artillery Battery",
   "group": "support",
   "kind": "reg",
   "abg": [
@@ -658,7 +658,7 @@
   "tech": true
  },
  "SP_AA_Battery": {
-  "name": "SP Anti-Air Platoon",
+  "name": "Self-Propelled Air Defence Battery",
   "group": "support",
   "kind": "reg",
   "abg": [
@@ -673,7 +673,7 @@
   "tech": true
  },
  "air_assault_arty_battery": {
-  "name": "Airmobile Artillery Platoon",
+  "name": "Airmobile Artillery Battery",
   "group": "support",
   "kind": "reg",
   "abg": [
@@ -684,7 +684,7 @@
   "tech": true
  },
  "armor_Comp": {
-  "name": "Tank Platoon",
+  "name": "Tank Company",
   "group": "support",
   "kind": "reg",
   "abg": [
@@ -697,7 +697,7 @@
   "tech": true
  },
  "attack_helo_comp": {
-  "name": "Attack Helicopter Flight",
+  "name": "Attack Helicopter Company",
   "group": "support",
   "kind": "reg",
   "abg": [
@@ -712,7 +712,7 @@
   "tech": true
  },
  "drone_tactical_company": {
-  "name": "FPV Drone Platoon",
+  "name": "FPV Drone Company",
   "group": "support",
   "kind": "reg",
   "abg": [],
@@ -721,7 +721,7 @@
   "tech": true
  },
  "Militia_Recce_Comp": {
-  "name": "Militia Recce Platoon",
+  "name": "Militia Recce Company",
   "group": "support",
   "kind": "reg",
   "abg": [
@@ -732,7 +732,7 @@
   "tech": false
  },
  "L_Recce_Comp": {
-  "name": "Infantry Recce Platoon",
+  "name": "Infantry Recce Company",
   "group": "support",
   "kind": "reg",
   "abg": [
@@ -747,7 +747,7 @@
   "tech": false
  },
  "Mot_Recce_Comp": {
-  "name": "Motorized Recce Platoon",
+  "name": "Motorized Recce Company",
   "group": "support",
   "kind": "reg",
   "abg": [
@@ -761,7 +761,7 @@
   "tech": false
  },
  "Mech_Recce_Comp": {
-  "name": "Mechanized Recce Platoon",
+  "name": "Mechanized Recce Company",
   "group": "support",
   "kind": "reg",
   "abg": [
@@ -775,7 +775,7 @@
   "tech": true
  },
  "Arm_Recce_Comp": {
-  "name": "Heavy Mechanized Recce Platoon",
+  "name": "Heavy Mechanized Recce Company",
   "group": "support",
   "kind": "reg",
   "abg": [
@@ -789,7 +789,7 @@
   "tech": true
  },
  "armor_Recce_Comp": {
-  "name": "Armored Recce Platoon",
+  "name": "Armored Recce Company",
   "group": "support",
   "kind": "reg",
   "abg": [
@@ -818,7 +818,7 @@
   "tech": false
  },
  "Heavy_mortar_company": {
-  "name": "Mortar Battery",
+  "name": "Mortar Company",
   "group": "support",
   "kind": "reg",
   "abg": [
@@ -834,7 +834,7 @@
   "tech": false
  },
  "AT_company": {
-  "name": "Infantry Anti-Tank Platoon",
+  "name": "Infantry Anti-Tank Company",
   "group": "support",
   "kind": "reg",
   "abg": [
@@ -849,7 +849,7 @@
   "tech": false
  },
  "Mot_AT_company": {
-  "name": "Mounted Anti-Tank Battery",
+  "name": "Vehicle Anti-Tank Company",
   "group": "support",
   "kind": "reg",
   "abg": [
@@ -863,7 +863,7 @@
   "tech": false
  },
  "AA_company": {
-  "name": "Anti-Air Battery",
+  "name": "Anti-Aircraft Company",
   "group": "support",
   "kind": "reg",
   "abg": [

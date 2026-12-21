@@ -24,7 +24,7 @@ tr:[
    cols:[C("Tank battalion","Leopard 2A4T1",x("MBT",4),RC),C("Tank battalion","M60TM",x("MBT",4),RC),C("Mechanized infantry","ACV-300 / Kaplan",x("APC",4),AT),C("Artillery battalion","T-155",x("SPA",3)),C("Air defense","Korkut",x("SAM",2))],sup:heavy()},
   "mkn","pyd","kom","amf","ktbk","top","atak","okk",
   {id:"sna",name:"Syrian National Army (proxy)",eg:"Turkish-backed Syrian factions in northern Syria. Cheap infantry for occupied areas.",
-   cols:[C("Faction battalion","T-55 / mortars",x("MOT",4),["Tank Platoon","Mortar Battery"]),C("Faction battalion","",x("MOT",4),AT)],sup:garrison()}]},
+   cols:[C("Faction battalion","T-55 / mortars",x("MOT",4),["Tank Company","Mortar Company"]),C("Faction battalion","",x("MOT",4),AT)],sup:garrison()}]},
  {from:2026,label:"Altay and the new army",plan:1,sum:"Altay tanks (first deliveries 2025), Tulpar tracked IFVs, Yıldırım howitzers and the T-929 ATAK-2 helicopter enter service toward 2030. Shown as planned.",T:[
   {id:"zrh",name:"Zırhlı Tugay (Armored Brigade)",eg:"Altay and Leopard 2A4T1 with Tulpar IFVs (planned).",
    cols:[C("Tank battalion","Altay",x("MBT",4),RC),C("Tank battalion","Leopard 2A4T1",x("MBT",4),RC),C("Mechanized infantry","Tulpar",x("IFV",4),AT),C("Artillery battalion","T-155 / Yıldırım",x("SPA",3)),C("Air defense","Korkut",x("SAM",2))],sup:heavy()},

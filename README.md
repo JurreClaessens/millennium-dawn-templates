@@ -10,6 +10,8 @@ Live site: GitHub Pages, served from `docs/`.
 - `data/md-units.json` – unit names, groups and slot rules read from the mod files (`tools/scan_units.py`).
 - `gen.js` – converts and checks every template against Millennium Dawn's slot rules and writes `out/<nation>.html`.
 - `hub.js` – the nation index.
+- `data/md-equipment.json` – every equipment type, role, hull and designer slot in the playset, after load order (`tools/scan_equipment.py`).
+- `equip.js` – builds the Equipment types page from it.
 - `build-pages.js` – copies everything into `docs/` for GitHub Pages.
 
 ```
